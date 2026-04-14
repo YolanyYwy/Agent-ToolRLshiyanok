@@ -1,0 +1,89 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['delivery', 'airline', 'retail', 'instore', 'ota']
+
+============================================================
+[Phase 2] Task 0: Training on delivery
+============================================================
+Task 0 (delivery):   0%|                                                         | 0/100 [00:00<?, ]/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+
+[Step 0] Task 1/1: 20715001
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 514.3s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 33.4s, 12 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  warnings.warn(  # warn only once
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 1, 1, 1, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=4, pos=0, neg=4
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0, 0.0]
+
+[Step 1] Task 1/1: 90715001
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 7.9s, 4 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 115.3s, 44 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+[TrajectoryEvaluator] Starting evaluation: 7 rubrics, 1 windows, 4 messages
+[TrajectoryEvaluator] Evaluating window 1/1...
+[TrajectoryEvaluator] API rate limited (403), retry 1/8 after 10s
+[TrajectoryEvaluator] API rate limited (403), retry 2/8 after 20s
+[TrajectoryEvaluator] API rate limited (403), retry 3/8 after 30s
+    [Rank 0] Trajectory 1 TIMEOUT after 60s, using default reward 0.0
+[TrajectoryEvaluator] API rate limited (403), retry 4/8 after 40s
+[TrajectoryEvaluator] API rate limited (403), retry 5/8 after 50s
+[TrajectoryEvaluator] API rate limited (403), retry 6/8 after 60s
+[TrajectoryEvaluator] API rate limited (403), retry 7/8 after 70s
+[TrajectoryEvaluator] API rate limited (403), retry 8/8 after 80s
+Warning: Failed to evaluate window 1: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+[TrajectoryEvaluator] Window 1/1 done.
+[TrajectoryEvaluator] rubrics_met=0/7, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: The delivery address for the ice cream cake order ... -> False
+  rubric_1: The estimated delivery time for the ice cream cake... -> False
+  rubric_2: The ice cream cake should match the scene of mothe... -> False
+  rubric_3: The delivery address for the pure tea beverage ord... -> False
+  rubric_4: The estimated delivery time for the pure tea bever... -> False
+  rubric_5: The pure tea beverage order should select products... -> False
+  rubric_6: The two tea beverages in the pure tea beverage ord... -> False
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...

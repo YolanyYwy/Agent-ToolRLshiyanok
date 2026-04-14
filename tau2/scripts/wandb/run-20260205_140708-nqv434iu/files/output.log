@@ -1,0 +1,76 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 1] Zero-shot evaluation (before any training)
+============================================================
+Training domains: ['instore', 'ota', 'delivery']
+Generalization domain: telecom
+
+[Zero-shot] Testing instore...
+
+[Eval] Starting distributed pass@k evaluation on instore
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 10826302
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 134.1s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+(284.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 2/20: 10826189
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 92.1s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(176.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 3/20: 10826234
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 171.6s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(175.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 4/20: 10826331
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 115.3s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(251.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 5/20: 10826120
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 78.5s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(118.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 6/20: 10826077
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 148.8s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(246.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 7/20: 10826038
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 206.0s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories

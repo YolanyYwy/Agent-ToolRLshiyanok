@@ -1,0 +1,392 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['instore', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on instore
+============================================================
+Task 0 (instore):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 10826016
+  → Generating 2 trajectories...
+  [Sample 1/2] Creating agent and user...
+  [Sample 1/2] Starting orchestrator...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Hi, I’m looking for some recommendations. I want to find a place for hair care near my office, and I also want to do some yoga nearby on the same day. Can you help me with this?...
+[Rank 0][Agent] Starting generation, prompt_len=8381, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 1903
+[Rank 0][Agent] Generation done in 1.20s, output_tokens=29
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["hair care", "yoga"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['hair care', 'yoga']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Hi, I’m looking for some recommendations. I want to find a place for hair care near my office, and I also want to do some yoga nearby on the same day. Can you help me with this?...
+[Rank 0][Agent] Starting generation, prompt_len=27738, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 8601
+[Rank 0][Agent] Generation done in 6.72s, output_tokens=264
+[Agent] Response: Here are some shops that match your criteria for hair care and yoga:
+
+### Hair Care Salons:
+1. **Yunzi Hair Care Salon** - Located in Shanghai, offers services like Scalp Treatment, Protein Correction, and Hair Repair.
+2. **Fashion Color Art Hair Studio** - Located in Changsha, offers Hairdressing,
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thanks for the list! I need a bit more detail to decide. For the hair care, I want a package that includes both a scalp massage and a protein correction—my hair is a bit dry, so both are important. Ca...
+[Rank 0][Agent] Starting generation, prompt_len=29610, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 9035
+[Rank 0][Agent] Generation done in 1.87s, output_tokens=44
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["scalp massage", "protein correction", "advanced private class", "multi-class card", "Shanghai"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['scalp massage', 'protein correction', 'advanced private class', 'multi-class card', 'Shanghai']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thanks for the list! I need a bit more detail to decide. For the hair care, I want a package that includes both a scalp massage and a protein correction—my hair is a bit dry, so both are important. Ca...
+[Rank 0][Agent] Starting generation, prompt_len=71301, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 23174
+[Rank 0][Agent] Generation done in 10.41s, output_tokens=318
+[Agent] Response: Based on your requirements, here are the details for the hair care and yoga services:
+
+### Hair Care (Scalp Massage + Protein Correction in Shanghai):
+- **Yunzi Hair Care Salon** (Shanghai):
+  - **Services**: Scalp Treatment, Protein Correction, Hair Repair, Scalp Massage.
+  - **Price**: Free (book_
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: That sounds good so far. Before I book, can you confirm that the hair care package at Yunzi Hair Care Salon definitely includes both a scalp massage and a protein correction in one session? I want to ...
+[Rank 0][Agent] Starting generation, prompt_len=73056, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 23609
+[Rank 0][Agent] Generation done in 4.43s, output_tokens=44
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["scalp massage", "protein correction", "multi-class card", "advanced private class", "Shanghai"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['scalp massage', 'protein correction', 'multi-class card', 'advanced private class', 'Shanghai']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: That sounds good so far. Before I book, can you confirm that the hair care package at Yunzi Hair Care Salon definitely includes both a scalp massage and a protein correction in one session? I want to ...
+[Rank 0][Agent] Starting generation, prompt_len=114748, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 37749
+[Rank 0][Agent] Generation done in 16.35s, output_tokens=342
+[Agent] Response: Based on the latest search results, here are the confirmed details for the services you're interested in:
+
+### Hair Care (Scalp Massage + Protein Correction at Yunzi Hair Care Salon):
+- **Service Package**: The salon offers a package that includes both **scalp massage** and **protein correction** as
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Great, thanks for confirming all the details. Yes, please help me book the hair care package at Yunzi Hair Care Salon for 10 AM the day after tomorrow. After that, I’d like to schedule the advanced pr...
+[Rank 0][Agent] Starting generation, prompt_len=116484, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 38171
+[Rank 0][Agent] Generation done in 8.52s, output_tokens=42
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["book", "Yunzi Hair Care Salon", "Lotus Yoga (People's Square Branch")}}
+</tool_call>
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you! Please let me know once both appointments are confirmed, and share the exact times for the yoga class so I can plan my schedule accordingly. I want to make sure there’s enough time between ...
+[Rank 0][Agent] Starting generation, prompt_len=116952, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 38271
+[Rank 0][Agent] Generation done in 11.99s, output_tokens=172
+[Agent] Response: <tool_call>
+{"name": "instore_book", "arguments": {"user_id": "user123", "shop_id": "S17564420293324227_I00001", "time": "2023-10-26 10:00:00", "customer_count": 1}}
+</tool_call>
+<tool_call>
+{"name": "instore_book", "arguments": {"user_id": "user123", "shop_id": "S17564420293324227_I00003", "time":
+[Agent] Tool call: instore_book({'user_id': 'user123', 'shop_id': 'S17564420293324227_I00001', 'time': '2023-10-26 10:00:00', 'customer_count': 1})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you! Please let me know once both appointments are confirmed, and share the exact times for the yoga class so I can plan my schedule accordingly. I want to make sure there’s enough time between ...
+[Rank 0][Agent] Starting generation, prompt_len=117288, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 38410
+[Rank 0][Agent] Generation done in 9.78s, output_tokens=86
+[Agent] Response: <tool_call>
+{"name": "instore_reservation", "arguments": {"user_id": "user123", "shop_id": "S17564420293324227_I00001", "time": "2023-10-26 10:00:00", "customer_count": 1}}
+</tool_call>
+[Agent] Tool call: instore_reservation({'user_id': 'user123', 'shop_id': 'S17564420293324227_I00001', 'time': '2023-10-26 10:00:00', 'customer_count': 1})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you! Please let me know once both appointments are confirmed, and share the exact times for the yoga class so I can plan my schedule accordingly. I want to make sure there’s enough time between ...
+[Rank 0][Agent] Starting generation, prompt_len=117779, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 38626
+[Rank 0][Agent] Generation done in 9.81s, output_tokens=86
+[Agent] Response: <tool_call>
+{"name": "instore_book", "arguments": {"user_id": "user123", "shop_id": "S17564420293324227_I00003", "time": "2023-10-26 13:00:00", "customer_count": 1}}
+</tool_call>
+[Agent] Tool call: instore_book({'user_id': 'user123', 'shop_id': 'S17564420293324227_I00003', 'time': '2023-10-26 13:00:00', 'customer_count': 1})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you! Please let me know once both appointments are confirmed, and share the exact times for the yoga class so I can plan my schedule accordingly. I want to make sure there’s enough time between ...
+[Rank 0][Agent] Starting generation, prompt_len=118115, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 38765
+[Rank 0][Agent] Generation done in 9.86s, output_tokens=86
+[Agent] Response: <tool_call>
+{"name": "instore_reservation", "arguments": {"user_id": "user123", "shop_id": "S17564420293324227_I00003", "time": "2023-10-26 13:00:00", "customer_count": 1}}
+</tool_call>
+[Agent] Tool call: instore_reservation({'user_id': 'user123', 'shop_id': 'S17564420293324227_I00003', 'time': '2023-10-26 13:00:00', 'customer_count': 1})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you! Please let me know once both appointments are confirmed, and share the exact times for the yoga class so I can plan my schedule accordingly. I want to make sure there’s enough time between ...
+[Rank 0][Agent] Starting generation, prompt_len=118606, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 38983
+[Rank 0][Agent] Generation done in 12.30s, output_tokens=173
+[Agent] Response: Both appointments have been successfully reserved:
+
+1. **Hair Care at Yunzi Hair Care Salon**:
+   - **Time**: 2023-10-26 10:00:00 (10:00 AM)
+   - **Shop**: Yunzi Hair Care Salon
+   - **Status**: Unpaid
+
+2. **Advanced Private Yoga Class at Lotus Yoga (People’s Square Branch)**:
+   - **Time**: 2023-10
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Perfect, the timing works for me. Please help me complete the payment for both appointments now. Let me know if you need any information from me to process the payment....
+[Rank 0][Agent] Starting generation, prompt_len=119392, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 39199
+[Rank 0][Agent] Generation done in 10.17s, output_tokens=90
+[Agent] Response: <tool_call>
+{"name": "pay_instore_reservation", "arguments": {"reservation_id": "#RESERVATION#3bae045fa2", "user_id": "user123"}}
+</tool_call>
+<tool_call>
+{"name": "pay_instore_reservation", "arguments": {"reservation_id": "#RESERVATION#57436e745b", "user_id": "user123"}}
+</tool_call>
+[Agent] Tool call: pay_instore_reservation({'reservation_id': '#RESERVATION#3bae045fa2', 'user_id': 'user123'})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Perfect, the timing works for me. Please help me complete the payment for both appointments now. Let me know if you need any information from me to process the payment....
+[Rank 0][Agent] Starting generation, prompt_len=119673, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 39276
+[Rank 0][Agent] Generation done in 8.82s, output_tokens=41
+[Agent] Response: <tool_call>
+{"name": "pay_instore_book", "arguments": {"book_id": "#BOOK#7654321", "user_id": "user123"}}
+</tool_call>
+[Agent] Tool call: pay_instore_book({'book_id': '#BOOK#7654321', 'user_id': 'user123'})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Perfect, the timing works for me. Please help me complete the payment for both appointments now. Let me know if you need any information from me to process the payment....
+[Rank 0][Agent] Starting generation, prompt_len=119965, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 39357
+[Rank 0][Agent] Generation done in 8.95s, output_tokens=44
+[Agent] Response: <tool_call>
+{"name": "pay_instore_reservation", "arguments": {"reservation_id": "#RESERVATION#3bae045fa2", "user_id": "user123"}}
+</tool_call>
+[Agent] Tool call: pay_instore_reservation({'reservation_id': '#RESERVATION#3bae045fa2', 'user_id': 'user123'})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Perfect, the timing works for me. Please help me complete the payment for both appointments now. Let me know if you need any information from me to process the payment....
+[Rank 0][Agent] Starting generation, prompt_len=120246, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 39434
+[Rank 0][Agent] Generation done in 10.03s, output_tokens=82
+[Agent] Response: I apologize for the confusion. Let me correct that.
+
+To pay for your **hair care reservation**, I will use the `pay_instore_reservation` tool with the reservation ID and your user ID. For the **yoga reservation**, I will use the same tool with the respective reservation ID.
+
+Please wait while I proc
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Alright, I’ll wait for your confirmation once the payment is done. Please let me know if you need anything else from me....
+[Rank 0][Agent] Starting generation, prompt_len=120820, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 39551
+[Rank 0][Agent] Generation done in 11.41s, output_tokens=132
+[Agent] Response: I understand. Let me proceed with the payment for both reservations.
+
+### Payment for Hair Care Reservation:
+- **Reservation ID**: `#RESERVATION#3bae045fa2`
+- **User ID**: `user123`
+
+### Payment for Yoga Reservation:
+- **Reservation ID**: `#RESERVATION#57436e745b`
+- **User ID**: `user123`
+
+I will no
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+  ✗ Sample 1 failed: tenacity import failed please run `pip install tenacity`. ErrorNo module named 'tenacity'
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 762, in completion
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 690, in completion
+    ) = self.make_sync_openai_chat_completion_request(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/litellm_core_utils/logging_utils.py", line 237, in sync_wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 502, in make_sync_openai_chat_completion_request
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 477, in make_sync_openai_chat_completion_request
+    raw_response = openai_client.chat.completions.with_raw_response.create(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_legacy_response.py", line 364, in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1192, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 500 - {'error': {'message': 'upstream error: do request failed (request id: 20260204220418798918088eq4OYz9l)', 'type': 'new_api_error', 'param': '', 'code': 'do_request_failed'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 2494, in completion
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 2466, in completion
+    response = openai_chat_completions.completion(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 773, in completion
+    raise OpenAIError(
+litellm.llms.openai.common_utils.OpenAIError: Error code: 500 - {'error': {'message': 'upstream error: do request failed (request id: 20260204220418798918088eq4OYz9l)', 'type': 'new_api_error', 'param': '', 'code': 'do_request_failed'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/utils.py", line 1560, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 4205, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2356, in exception_type
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 547, in exception_type
+    raise InternalServerError(
+litellm.exceptions.InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - upstream error: do request failed (request id: 20260204220418798918088eq4OYz9l)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 4219, in completion_with_retries
+    import tenacity
+ModuleNotFoundError: No module named 'tenacity'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 344, in generate_responses
+    simulation_run = orchestrator.run()
+                     ^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 397, in run
+    self.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 466, in step
+    user_msg, self.user_state = self.user.generate_next_message(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 136, in generate_next_message
+    return self._generate_next_message(message, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 158, in _generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 232, in generate
+    raise e
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 223, in generate
+    response = completion(
+               ^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/utils.py", line 1684, in wrapper
+    return litellm.completion_with_retries(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 4221, in completion_with_retries
+    raise Exception(
+Exception: tenacity import failed please run `pip install tenacity`. ErrorNo module named 'tenacity'
+  [Sample 2/2] Creating agent and user...
+  [Sample 2/2] Starting orchestrator...
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+  ✗ Sample 2 failed: tenacity import failed please run `pip install tenacity`. ErrorNo module named 'tenacity'
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 762, in completion
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 690, in completion
+    ) = self.make_sync_openai_chat_completion_request(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/litellm_core_utils/logging_utils.py", line 237, in sync_wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 502, in make_sync_openai_chat_completion_request
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 477, in make_sync_openai_chat_completion_request
+    raw_response = openai_client.chat.completions.with_raw_response.create(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_legacy_response.py", line 364, in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1192, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 500 - {'error': {'message': 'upstream error: do request failed (request id: 20260204220623826782942XnzcCCyP)', 'type': 'new_api_error', 'param': '', 'code': 'do_request_failed'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 2494, in completion
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 2466, in completion
+    response = openai_chat_completions.completion(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 773, in completion
+    raise OpenAIError(
+litellm.llms.openai.common_utils.OpenAIError: Error code: 500 - {'error': {'message': 'upstream error: do request failed (request id: 20260204220623826782942XnzcCCyP)', 'type': 'new_api_error', 'param': '', 'code': 'do_request_failed'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/utils.py", line 1560, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 4205, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2356, in exception_type
+    raise e
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 547, in exception_type
+    raise InternalServerError(
+litellm.exceptions.InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - upstream error: do request failed (request id: 20260204220623826782942XnzcCCyP)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 4219, in completion_with_retries
+    import tenacity
+ModuleNotFoundError: No module named 'tenacity'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 344, in generate_responses
+    simulation_run = orchestrator.run()
+                     ^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 397, in run
+    self.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 466, in step
+    user_msg, self.user_state = self.user.generate_next_message(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 136, in generate_next_message
+    return self._generate_next_message(message, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 158, in _generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 232, in generate
+    raise e
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 223, in generate
+    response = completion(
+               ^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/utils.py", line 1684, in wrapper
+    return litellm.completion_with_retries(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/litellm/main.py", line 4221, in completion_with_retries
+    raise Exception(
+Exception: tenacity import failed please run `pip install tenacity`. ErrorNo module named 'tenacity'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 1] Task 1/1: 10826058
+  → Generating 2 trajectories...
+  [Sample 1/2] Creating agent and user...
+  [Sample 1/2] Starting orchestrator...

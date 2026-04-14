@@ -1,0 +1,213 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help updating a passenger's information on my reservation.
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 3074, max_new_tokens: 1024
+[Agent] Generation done in 1.33s, output_tokens=29
+[Agent] Response: To update a passenger's information on your reservation, I will need the reservation ID and the updated passenger details. Could you please provide these?...
+    Assistant: To update a passenger's information on your reservation, I will need the reservation ID and the updated passenger details. Could you please provide these?
+
+  [Step 3] agent -> user
+    User: Of course, I can help with that. Could you please provide your reservation number and let me know which passenger's information needs to be updated?
+
+  [Step 4] user -> agent
+[Agent] Input tokens: 3141, max_new_tokens: 1024
+[Agent] Generation done in 0.72s, output_tokens=21
+[Agent] Response: I will need the reservation ID and the updated passenger details to proceed. Could you please provide these?...
+    Assistant: I will need the reservation ID and the updated passenger details to proceed. Could you please provide these?
+
+  [Step 5] agent -> user
+    User: My reservation number is RVKGA6. I need to correct a passenger's name due to a typo.
+
+  [Step 6] user -> agent
+[Agent] Input tokens: 3193, max_new_tokens: 1024
+[Agent] Generation done in 0.81s, output_tokens=25
+[Agent] Response: <tool_call>
+{"name": "get_reservation_details", "arguments": {"reservation_id": "RVKGA6"}}
+</tool_call>...
+[Agent] Tool call: get_reservation_details
+    Tool Call: get_reservation_details({'reservation_id': 'RVKGA6'}...)
+
+  [Step 7] agent -> env
+    Tool: {"reservation_id": "RVKGA6", "user_id": "fatima_ito_3977", "origin": "SEA", "destination": "DFW", "flight_type": "one_way", "cabin": "economy", "flights": [{"flight_number": "HAT221", "origin": "SEA",...
+
+  [Step 8] env -> agent
+[Agent] Input tokens: 3463, max_new_tokens: 1024
+[Agent] Generation done in 3.48s, output_tokens=143
+[Agent] Response: The reservation details for your reservation number RVKGA6 are as follows:
+
+- **User ID**: fatima_ito_3977
+- **Origin**: SEA
+- **Destination**: DFW
+- **Flight Type**: One Way
+- **Cabin Class**: Econom...
+    Assistant: The reservation details for your reservation number RVKGA6 are as follows:
+
+- **User ID**: fatima_ito_3977
+- **Origin**: SEA
+- **Destination**: DFW
+- **Flight Type**: One Way
+- **Cabin Class**: Econom...
+
+  [Step 9] agent -> user
+    User: Sure, the name should be "Fatima Ito"—it was entered as "Fatina Ito" by mistake. Can you update it to the correct spelling?
+
+  [Step 10] user -> agent
+[Agent] Input tokens: 3649, max_new_tokens: 1024
+[Agent] Generation done in 1.70s, output_tokens=63
+[Agent] Response: <tool_call>
+{"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": [{"first_name": "Fatima", "last_name": "Ito", "dob": "1983-09-19"}]}}
+</tool_call>...
+[Agent] Tool call: update_reservation_passengers
+    Tool Call: update_reservation_passengers({'reservation_id': 'RVKGA6', 'passengers': [{'first_name': 'Fatima', 'last_name': 'Ito', 'dob': '198...)
+
+  [Step 11] agent -> env
+    Tool: {"reservation_id": "RVKGA6", "user_id": "fatima_ito_3977", "origin": "SEA", "destination": "DFW", "flight_type": "one_way", "cabin": "economy", "flights": [{"flight_number": "HAT221", "origin": "SEA",...
+
+  [Step 12] env -> agent
+[Agent] Input tokens: 3957, max_new_tokens: 1024
+[Agent] Generation done in 0.99s, output_tokens=30
+[Agent] Response: The passenger name has been successfully updated to "Fatima Ito".
+
+Let me know if there is anything else I can assist you with!...
+    Assistant: The passenger name has been successfully updated to "Fatima Ito".
+
+Let me know if there is anything else I can assist you with!
+
+  [Step 13] agent -> user
+    User: Thank you for providing the correct spelling. I will update the passenger name from "Fatina Ito" to "Fatima Ito" on your reservation.
+
+Is there anything else you would like to update or need help with...
+
+  [Step 14] user -> agent
+[Agent] Input tokens: 4042, max_new_tokens: 1024
+[Agent] Generation done in 1.01s, output_tokens=31
+[Agent] Response: You're welcome! I'm glad I could help. If you need any further assistance, feel free to ask. Have a great day! 😊...
+    Assistant: You're welcome! I'm glad I could help. If you need any further assistance, feel free to ask. Have a great day! 😊
+
+  [Step 15] agent -> user
+    User: No, that's all I needed to update. Thank you for your help! ###STOP###
+
+  [Summary] Steps=15, Messages=16, Duration=23.38s
+  [Rank 0] Sample 1/2 done in 23.4s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help updating a passenger's information on my reservation.
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 3074, max_new_tokens: 1024
+[Agent] Generation done in 0.88s, output_tokens=29
+[Agent] Response: To update a passenger's information on your reservation, I'll need the reservation ID and the new passenger details. Could you please provide these?...
+    Assistant: To update a passenger's information on your reservation, I'll need the reservation ID and the new passenger details. Could you please provide these?
+
+  [Step 3] agent -> user
+    User: Of course, I can help with that. Could you please provide your reservation number and let me know which passenger's information needs to be updated?
+
+  [Step 4] user -> agent
+[Agent] Input tokens: 3141, max_new_tokens: 1024
+[Agent] Generation done in 0.62s, output_tokens=17
+[Agent] Response: Sure, I need your reservation number to proceed. Could you please provide it?...
+    Assistant: Sure, I need your reservation number to proceed. Could you please provide it?
+
+  [Step 5] agent -> user
+    User: My reservation number is RVKGA6. I need to correct a passenger's name due to a typo.
+
+  [Step 6] user -> agent
+[Agent] Input tokens: 3189, max_new_tokens: 1024
+[Agent] Generation done in 0.80s, output_tokens=25
+[Agent] Response: <tool_call>
+{"name": "get_reservation_details", "arguments": {"reservation_id": "RVKGA6"}}
+</tool_call>...
+[Agent] Tool call: get_reservation_details
+    Tool Call: get_reservation_details({'reservation_id': 'RVKGA6'}...)
+
+  [Step 7] agent -> env
+    Tool: {"reservation_id": "RVKGA6", "user_id": "fatima_ito_3977", "origin": "SEA", "destination": "DFW", "flight_type": "one_way", "cabin": "economy", "flights": [{"flight_number": "HAT221", "origin": "SEA",...
+
+  [Step 8] env -> agent
+[Agent] Input tokens: 3459, max_new_tokens: 1024
+[Agent] Generation done in 1.00s, output_tokens=33
+[Agent] Response: Could you please provide the corrected passenger name details? I'll need the first name, last name, and date of birth for the passenger you want to update....
+    Assistant: Could you please provide the corrected passenger name details? I'll need the first name, last name, and date of birth for the passenger you want to update.
+
+  [Step 9] agent -> user
+    User: Thank you for providing your reservation number. Could you please let me know the correct spelling of the passenger's name and what the typo was?
+
+  [Step 10] user -> agent
+[Agent] Input tokens: 3529, max_new_tokens: 1024
+[Agent] Generation done in 1.28s, output_tokens=45
+[Agent] Response: Sure, the passenger's name is Fatima Ito, and the typo was in the last name. The correct spelling is Fatima Ito. Could you please confirm if you want to update the passenger's name?...
+    Assistant: Sure, the passenger's name is Fatima Ito, and the typo was in the last name. The correct spelling is Fatima Ito. Could you please confirm if you want to update the passenger's name?
+
+  [Step 11] agent -> user
+    User: The correct spelling should be "Fatima Ito"—the last name was misspelled in the reservation. Please update it to "Ito."
+
+  [Step 12] user -> agent
+[Agent] Input tokens: 3613, max_new_tokens: 1024
+[Agent] Generation done in 1.69s, output_tokens=63
+[Agent] Response: <tool_call>
+{"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": [{"first_name": "Fatima", "last_name": "Ito", "dob": "1983-09-19"}]}}
+</tool_call>...
+[Agent] Tool call: update_reservation_passengers
+    Tool Call: update_reservation_passengers({'reservation_id': 'RVKGA6', 'passengers': [{'first_name': 'Fatima', 'last_name': 'Ito', 'dob': '198...)
+
+  [Step 13] agent -> env
+    Tool: {"reservation_id": "RVKGA6", "user_id": "fatima_ito_3977", "origin": "SEA", "destination": "DFW", "flight_type": "one_way", "cabin": "economy", "flights": [{"flight_number": "HAT221", "origin": "SEA",...
+
+  [Step 14] env -> agent
+[Agent] Input tokens: 3921, max_new_tokens: 1024
+[Agent] Generation done in 0.89s, output_tokens=26
+[Agent] Response: The passenger's name has been successfully updated to "Fatima Ito". Let me know if you need any further assistance!...
+    Assistant: The passenger's name has been successfully updated to "Fatima Ito". Let me know if you need any further assistance!
+
+  [Step 15] agent -> user
+    User: Thank you for the corrected information. I will update the last name to "Ito" for Fatima Ito on your reservation. Is there anything else you would like to update or any other assistance you need?
+
+  [Step 16] user -> agent
+[Agent] Input tokens: 3999, max_new_tokens: 1024
+[Agent] Generation done in 1.26s, output_tokens=42
+[Agent] Response: You're welcome! The last name for Fatima Ito has been updated to "Ito" on your reservation. If you need any further assistance, feel free to ask. Have a great day!...
+    Assistant: You're welcome! The last name for Fatima Ito has been updated to "Ito" on your reservation. If you need any further assistance, feel free to ask. Have a great day!
+
+  [Step 17] agent -> user
+    User: No, that's all I needed to update. Thank you for your help! ###STOP###
+
+  [Summary] Steps=17, Messages=18, Duration=27.19s
+  [Rank 0] Sample 2/2 done in 27.2s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  warnings.warn(  # warn only once
+  [DEBUG] All ranks synchronized.
+  [DEBUG] Phase 2: Computing rewards for 2 trajectories...
+  [DEBUG] Phase 2 done. local_rewards=[1.0, 1.0]
+  [DEBUG] Phase 3: Gathering rewards across ranks...

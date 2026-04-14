@@ -1,0 +1,36 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential1/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+[Phase 2] Loaded single-domain results from logs/sequential1/phase1_5_single_domain.json
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['delivery', 'instore']
+[Resume] Loaded previous results from logs/sequential1/phase2_training.json
+[Resume] performance_matrix keys: [0, 1]
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 257, in <module>
+    main()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 243, in main
+    trainer.run_phase2_training(
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 1965, in run_phase2_training
+    print(f"\n[Resume] Starting from task {start_task_idx} ({train_domains[start_task_idx]})")
+                                                             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 257, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 243, in main
+[rank0]:     trainer.run_phase2_training(
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 1965, in run_phase2_training
+[rank0]:     print(f"\n[Resume] Starting from task {start_task_idx} ({train_domains[start_task_idx]})")
+[rank0]:                                                              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[rank0]: IndexError: list index out of range

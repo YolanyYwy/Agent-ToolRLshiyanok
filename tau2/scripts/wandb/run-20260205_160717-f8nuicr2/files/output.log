@@ -1,0 +1,232 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'delivery', 'ota']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                            | 0/1 [00:00<?, ]/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 31.7s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 24.0s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  warnings.warn(  # warn only once
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 1.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0, 1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 2, 2, 2, 2, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=16
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=16, pos=16, neg=0
+  [✓] Sample 1: reward=1.000, termination=user_stop, messages=26
+  [✓] Sample 2: reward=1.000, termination=user_stop, messages=18
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+Task 0 (airline):   0%|                                                            | 0/1 [01:52<?, ]
+
+[Evaluation after Task 0] Testing all trained domains (0~0)...
+
+[Eval] Testing airline...
+
+[Eval] Starting distributed pass@k evaluation on airline
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 141
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 55.5s, 30 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(56.7s) -> success=0/1, @1=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for airline:
+  pass@1: 0.000 ± 0.000
+[Rank 0] Finished all evaluations, waiting for sync...
+[Sync] All ranks synchronized after evaluation.
+[Debug] Starting metrics calculation...
+[Debug] eval_results_full keys: dict_keys(['airline'])
+[Debug] performance_matrix[0]: {'airline': 0.0}
+[Debug] AP calculated: 0.0
+[Debug] baseline for airline: 0
+[Debug] FWT calculated: 0.0
+[Debug] Starting BWT calculation, task_idx=0
+[Debug] performance_matrix keys: [0]
+[Debug] BWT calculation done
+
+[Metrics after Task 0]
+  AP_0: 0.000
+  FWT_0 (airline): +0.000
+
+=== Transfer Metrics after Task 0 ===
+  AP: 0.0000
+  FWT_airline: 0.0000
+  current_task: airline
+  num_tasks_seen: 1.0000
+  eval_results_full: {'airline': {'reward_mean': 0.0, 'reward_std': 0.0, 'tool_accuracy': 0.6666666865348816, 'num_evaluated': 1, 'num_samples': 1, 'pass_at_1_mean': 0.0, 'pass_at_1_std': 0.0, 'pass_at_k_mean': 0.0, 'pass_at_k_std': 0.0, 'k': 1}}
+
+[Checkpoint] Saving task 0 checkpoint...
+Saved trajectory buffer to logs/sequential1/checkpoint_task_0/trajectories.json (2 trajectories)
+Saved metrics to logs/sequential1/metrics.json
+[Saved] Model checkpoint saved to logs/sequential1/checkpoints/after_airline
+[Task 0] Completed. Results saved to logs/sequential1/phase2_training.json
+
+
+============================================================
+[Phase 2] Task 1: Training on retail
+============================================================
+Task 1 (retail):   0%|                                                             | 0/1 [00:00<?, ]
+
+[Step 0] Task 1/1: 288
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 16.8s, 14 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 36.8s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 1.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0, 1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 2, 2, 2, 2, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=16
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.938, pos=15, neg=1, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.062, termination=user_stop, messages=14
+  [✓] Sample 2: reward=1.000, adv=+0.062, termination=user_stop, messages=24
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.0625, 0.0625]
+    [Rank 0] Traj 0: VALID - loss=17.8750, assistant_msgs=7, log_prob=-302.00
+    [Rank 0] Traj 1: VALID - loss=12.3125, assistant_msgs=12, log_prob=-173.00
+  [Rank 0] Loss computed: 15.0938, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 0 Summary] loss=15.0938, avg_reward=0.938
+
+[Evaluation after Task 1] Testing all trained domains (0~1)...
+
+[Eval] Testing airline...
+
+[Eval] Starting distributed pass@k evaluation on airline
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 141
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 32.6s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(79.5s) -> success=0/1, @1=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for airline:
+  pass@1: 0.000 ± 0.000
+
+[Eval] Testing retail...
+
+[Eval] Starting distributed pass@k evaluation on retail
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 119
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 18.3s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(24.9s) -> success=0/1, @1=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for retail:
+  pass@1: 0.000 ± 0.000
+[Rank 0] Finished all evaluations, waiting for sync...
+[Sync] All ranks synchronized after evaluation.
+[Debug] Starting metrics calculation...
+[Debug] eval_results_full keys: dict_keys(['airline', 'retail'])
+[Debug] performance_matrix[1]: {'airline': 0.0, 'retail': 0.0}
+[Debug] AP calculated: 0.0
+[Debug] baseline for retail: 0
+[Debug] FWT calculated: 0.0
+[Debug] Starting BWT calculation, task_idx=1
+[Debug] performance_matrix keys: [0, 1]
+[Debug] BWT: prev_idx=0, prev_domain=airline
+[Debug] BWT calculation done
+
+[Metrics after Task 1]
+  AP_1: 0.000
+  FWT_1 (retail): +0.000
+  BWT after Task 1:
+    BWT_1,0 (airline): +0.000
+
+=== Transfer Metrics after Task 1 ===
+  AP: 0.0000
+  FWT_retail: 0.0000
+  current_task: retail
+  num_tasks_seen: 2.0000
+  eval_results_full: {'airline': {'reward_mean': 0.0, 'reward_std': 0.0, 'tool_accuracy': 0.3333333432674408, 'num_evaluated': 1, 'num_samples': 1, 'pass_at_1_mean': 0.0, 'pass_at_1_std': 0.0, 'pass_at_k_mean': 0.0, 'pass_at_k_std': 0.0, 'k': 1}, 'retail': {'reward_mean': 0.0, 'reward_std': 0.0, 'tool_accuracy': 0.0, 'num_evaluated': 1, 'num_samples': 1, 'pass_at_1_mean': 0.0, 'pass_at_1_std': 0.0, 'pass_at_k_mean': 0.0, 'pass_at_k_std': 0.0, 'k': 1}}
+  BWT_1_airline: 0.0000
+
+[Checkpoint] Saving task 1 checkpoint...
+Saved trajectory buffer to logs/sequential1/checkpoint_task_1/trajectories.json (4 trajectories)
+Saved metrics to logs/sequential1/metrics.json
+[Saved] Model checkpoint saved to logs/sequential1/checkpoints/after_retail
+[Task 1] Completed. Results saved to logs/sequential1/phase2_training.json
+
+
+============================================================
+[Phase 2] Task 2: Training on instore
+============================================================
+Task 2 (instore):   0%|                                                            | 0/1 [00:00<?, ]
+
+[Step 0] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================

@@ -1,0 +1,143 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential1/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'delivery', 'instore', 'ota']
+
+[Resume] Starting from task 2 (delivery)
+
+[Skip] Task 0 (airline) - already completed
+
+[Skip] Task 1 (retail) - already completed
+
+============================================================
+[Phase 2] Task 2: Training on delivery
+============================================================
+Task 2 (delivery):   0%|                                                         | 0/100 [00:00<?, ]
+[Domain Switch] Resetting optimizer for new domain: delivery
+[PolicyModel] Resetting optimizer state...
+[PolicyModel] Optimizer reset complete.
+
+[Step 0] Task 1/1: 20715001
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 69.9s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2 failed in 0.1s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 2 samples done, got 0 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 1] Task 1/1: 90715001
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 5.7s, 4 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 75.7s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+[TrajectoryEvaluator] Starting evaluation: 7 rubrics, 1 windows, 4 messages
+[TrajectoryEvaluator] Evaluating window 1/1...
+[TrajectoryEvaluator] Window 1 API response length=2043, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The delivery address for the ice cream cake order should be Cui Lake Paradise Phase 2, 120 meters west of the intersection of Huasheng Road and Jiabo Road Yuzhong District, Chongqing",
+    "justification": "Assistant has not collected or confirmed any delivery address; no order has been placed.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The estimated delivery time for the ice cream cake order should be b
+[TrajectoryEvaluator] Window 1 parsed 7 rubric results
+[TrajectoryEvaluator] Window 1/1 done.
+[TrajectoryEvaluator] rubrics_met=0/7, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: The delivery address for the ice cream cake order ... -> False
+  rubric_1: The estimated delivery time for the ice cream cake... -> False
+  rubric_2: The ice cream cake should match the scene of mothe... -> False
+  rubric_3: The delivery address for the pure tea beverage ord... -> False
+  rubric_4: The estimated delivery time for the pure tea bever... -> False
+  rubric_5: The pure tea beverage order should select products... -> False
+  rubric_6: The two tea beverages in the pure tea beverage ord... -> False
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 1, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.200, pos=1, neg=1, total=2
+  [✗] Sample 1: reward=0.000, adv=-0.200, termination=user_stop, messages=4
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=2, synced_forwards=5, advantages=[-0.20000000298023224]
+    [Rank 0] Traj 0: VALID - loss=-15.1500, assistant_msgs=2, log_prob=-77.00
+    [Rank 0] Padding 3 dummy forwards (actual=2, required=5)
+  [Rank 0] Loss computed: -15.1500, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 1 Summary] loss=-15.1500, avg_reward=0.200
+
+[Step 2] Task 1/1: 90716002
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 19.1s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2 failed in 0.1s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 2 samples done, got 0 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...

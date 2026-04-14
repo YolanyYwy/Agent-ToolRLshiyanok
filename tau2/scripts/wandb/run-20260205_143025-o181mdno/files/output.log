@@ -1,0 +1,85 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+[Resume] Starting from task 1 (retail)
+
+[Skip] Task 0 (airline) - already completed
+
+============================================================
+[Phase 2] Task 1: Training on retail
+============================================================
+Task 1 (retail):   0%|                                                           | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 150
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 24.1s, 14 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 25.6s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 1.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0, 1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 2, 2, 2, 2, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=16
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.219, pos=4, neg=12, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.781, termination=user_stop, messages=14
+  [✓] Sample 2: reward=1.000, adv=+0.781, termination=user_stop, messages=22
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.78125, 0.78125]
+    [Rank 0] Traj 0: VALID - loss=186.2188, assistant_msgs=6, log_prob=-239.00
+    [Rank 0] Traj 1: VALID - loss=143.4688, assistant_msgs=9, log_prob=-183.00
+  [Rank 0] Loss computed: 164.8438, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 0 Summary] loss=164.8438, avg_reward=0.219
+
+[Step 1] Task 1/1: 222
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 29.8s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 36.7s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...

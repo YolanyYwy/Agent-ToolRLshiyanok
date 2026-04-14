@@ -1,0 +1,21 @@
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_setup.py:_flush():80] Current SDK version is 0.21.0
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_setup.py:_flush():80] Configure stats pid to 2944670
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_setup.py:_flush():80] Loading settings from /home/houzhiyan/.config/wandb/settings
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_setup.py:_flush():80] Loading settings from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/wandb/settings
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_init.py:setup_run_log_directory():703] Logging user logs to /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/wandb/run-20260204_225728-fkqyrh1l/logs/debug.log
+2026-02-04 22:57:28,855 INFO    MainThread:2944670 [wandb_init.py:setup_run_log_directory():704] Logging internal logs to /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/wandb/run-20260204_225728-fkqyrh1l/logs/debug-internal.log
+2026-02-04 22:57:28,856 INFO    MainThread:2944670 [wandb_init.py:init():830] calling init triggers
+2026-02-04 22:57:28,856 INFO    MainThread:2944670 [wandb_init.py:init():835] wandb.init called with sweep_config: {}
+config: {'model_name_or_path': '/home/houzhiyan/Qwen3-4B', 'model_dtype': 'bfloat16', 'temperature': 0.7, 'max_new_tokens': 1024, 'user_model': 'gpt-4.1', 'use_local_user_model': False, 'user_model_temperature': 0.0, 'user_api_base': 'https://api.lingleap.com/v1', 'user_api_key': 'sk-st5yh98uy1h854ngLMmiDkruIe8pPJPuLtZzCjM2a0qufOO4', 'seed': 42, 'num_samples_per_prompt': 2, 'kl_coef': 0.1, 'clip_range': 0.2, 'gamma': 1.0, 'batch_size_per_gpu': 1, 'gradient_accumulation_steps': 1, 'num_steps_per_task': 100, 'learning_rate': 1e-06, 'warmup_steps': 10, 'max_grad_norm': 1.0, 'cl_algorithm': 'sequential', 'replay_buffer_size': 1000, 'replay_ratio': 0.2, 'task_order': ['instore', 'retail', 'instore', 'ota', 'delivery', 'telecom'], 'max_tasks_per_domain': None, 'train_split': 0.8, 'world_size': 8, 'local_rank': 0, 'log_dir': 'logs/sequential', 'save_interval': 10, 'eval_interval': 5, 'skip_intermediate_eval': True, 'checkpoint_interval': 5, 'resume_from_checkpoint': None, 'resume_from_task': 0, 'resume_from_eval_domain': None, 'skip_training_for_resume_task': False, 'user_api_timeout': 60, 'user_api_max_retries': 3, 'verbose': False, 'log_interval': 10, 'use_progress_bar': True, 'save_trajectory_logs': True, 'trajectory_log_interval': 1, 'pass_at_k': 1, 'num_eval_samples': 1, 'num_eval_tasks': 1, 'single_domain_checkpoint_dir': None, 'use_flash_attention': True, 'gradient_checkpointing': True, 'wandb_project': 'qwen3-4b-cl', 'wandb_entity': None, 'wandb_run_name': None, 'wandb_tags': None, 'wandb_mode': None, '_wandb': {}}
+2026-02-04 22:57:28,856 INFO    MainThread:2944670 [wandb_init.py:init():871] starting backend
+2026-02-04 22:57:29,066 INFO    MainThread:2944670 [wandb_init.py:init():874] sending inform_init request
+2026-02-04 22:57:29,067 INFO    MainThread:2944670 [wandb_init.py:init():882] backend started and connected
+2026-02-04 22:57:29,069 INFO    MainThread:2944670 [wandb_init.py:init():953] updated telemetry
+2026-02-04 22:57:29,078 INFO    MainThread:2944670 [wandb_init.py:init():977] communicating run to backend with 90.0 second timeout
+2026-02-04 22:57:30,534 INFO    MainThread:2944670 [wandb_init.py:init():1029] starting run threads in backend
+2026-02-04 22:57:30,674 INFO    MainThread:2944670 [wandb_run.py:_console_start():2458] atexit reg
+2026-02-04 22:57:30,674 INFO    MainThread:2944670 [wandb_run.py:_redirect():2306] redirect: wrap_raw
+2026-02-04 22:57:30,674 INFO    MainThread:2944670 [wandb_run.py:_redirect():2375] Wrapping output streams.
+2026-02-04 22:57:30,674 INFO    MainThread:2944670 [wandb_run.py:_redirect():2398] Redirects installed.
+2026-02-04 22:57:30,675 INFO    MainThread:2944670 [wandb_init.py:init():1075] run started, returning control to user process

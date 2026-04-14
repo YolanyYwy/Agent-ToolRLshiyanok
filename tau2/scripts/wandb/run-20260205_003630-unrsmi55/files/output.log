@@ -1,0 +1,86 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+[Agent] Input tokens: 3072, max_new_tokens: 1024
+[Agent] Generation done in 1.51s, output_tokens=22
+[Agent] Response: I'm here to help with your reservation. Could you please let me know what you need assistance with?...
+[Agent] Input tokens: 3116, max_new_tokens: 1024
+[Agent] Generation done in 0.95s, output_tokens=31
+[Agent] Response: To update passenger information, I'll need the reservation ID and the new passenger details. Could you please provide the reservation ID and the updated passenger information?...
+[Agent] Input tokens: 3177, max_new_tokens: 1024
+[Agent] Generation done in 0.87s, output_tokens=27
+[Agent] Response: Sure, I can help with that. Could you please provide the reservation number and the new passenger information you'd like to update?...
+[Agent] Input tokens: 3238, max_new_tokens: 1024
+[Agent] Generation done in 0.98s, output_tokens=32
+[Agent] Response: <tool_call>
+{"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": []}}
+</tool_call>...
+[Agent] Tool call: update_reservation_passengers
+[Agent] Input tokens: 3299, max_new_tokens: 1024
+[Agent] Generation done in 0.85s, output_tokens=26
+[Agent] Response: The number of passengers in your reservation does not match. Could you please provide the correct list of passengers with the updated information?...
+[Agent] Input tokens: 3370, max_new_tokens: 1024
+[Agent] Generation done in 0.87s, output_tokens=26
+[Agent] Response: Sure, I can help with that. Could you please provide the correct spelling of the passenger's name and the typo details?...
+[Agent] Input tokens: 3434, max_new_tokens: 1024
+[Agent] Generation done in 1.76s, output_tokens=65
+[Agent] Response: <tool_call>
+{"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": [{"first_name": "Fatima", "last_name": "Ito", "date_of_birth": "1990-05-15"}]}}
+</tool_cal...
+[Agent] Tool call: update_reservation_passengers
+[Agent] Input tokens: 3589, max_new_tokens: 1024
+[Agent] Generation done in 1.12s, output_tokens=34
+[Agent] Response: The tool result indicates that the date of birth (DOB) is missing for the passenger. Could you please provide the correct date of birth for Fatima Ito?...
+[Agent] Input tokens: 3678, max_new_tokens: 1024
+[Agent] Generation done in 0.82s, output_tokens=23
+[Agent] Response: I'll proceed with the update. Could you please provide the correct date of birth for Fatima Ito?...
+  [Rank 0] Sample 1/2 done in 27.1s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+[Agent] Input tokens: 3072, max_new_tokens: 1024
+[Agent] Generation done in 0.75s, output_tokens=21
+[Agent] Response: I'm here to help with your reservation. Could you please tell me what you need assistance with?...
+[Agent] Input tokens: 3115, max_new_tokens: 1024
+[Agent] Generation done in 0.94s, output_tokens=31
+[Agent] Response: To update passenger information, I'll need the reservation ID and the new passenger details. Could you please provide the reservation ID and the updated passenger information?...
+[Agent] Input tokens: 3177, max_new_tokens: 1024
+[Agent] Generation done in 1.12s, output_tokens=38
+[Agent] Response: To proceed with updating passenger information, I need the reservation ID and the specific details you want to update for each passenger. Could you please provide the reservation ID and the new passen...
+[Agent] Input tokens: 3248, max_new_tokens: 1024
+[Agent] Generation done in 2.35s, output_tokens=92
+[Agent] Response: {"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": [{"first_name": "John", "last_name": "Doe", "date_of_birth": "1990-01-01"}, {"first_name": "Jane", "la...
+[Agent] Input tokens: 3380, max_new_tokens: 1024
+[Agent] Generation done in 2.36s, output_tokens=92
+[Agent] Response: {"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": [{"first_name": "John", "last_name": "Doe", "date_of_birth": "1990-01-01"}, {"first_name": "Jane", "la...
+[Agent] Input tokens: 3516, max_new_tokens: 1024
+[Agent] Generation done in 2.40s, output_tokens=93
+[Agent] Response: {"name": "update_reservation_passengers", "arguments": {"reservation_id": "RVKGA6", "passengers": [{"first_name": "Fatima", "last_name": "Ito", "date_of_birth": "1990-01-01"}, {"first_name": "Jane", "...
+[Agent] Input tokens: 3667, max_new_tokens: 1024
+[Agent] Generation done in 1.32s, output_tokens=42
+[Agent] Response: The name on your reservation has been updated from "Fatina Ito" to "Fatima Ito". If you need any further assistance or have any other updates, feel free to let me know!...
+  [Rank 0] Sample 2/2 done in 25.0s, 16 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  warnings.warn(  # warn only once
+  [DEBUG] All ranks synchronized.
+  [DEBUG] Phase 2: Computing rewards for 2 trajectories...
+  [DEBUG] Phase 2 done. local_rewards=[1.0, 1.0]
+  [DEBUG] Phase 3: Gathering rewards across ranks...

@@ -1,0 +1,144 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/replay/checkpoints/after_airline
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+[Phase 2] Loaded zero-shot results from logs/replay/phase1_zero_shot.json
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'delivery', 'ota']
+[Resume] Loaded previous results from logs/replay/phase2_training.json
+[Resume] performance_matrix keys: [0]
+
+[Resume] Starting from task 1 (retail)
+
+[Skip] Task 0 (airline) - already completed
+
+============================================================
+[Phase 2] Task 1: Training on retail
+============================================================
+Task 1 (retail):   0%|                                                             | 0/1 [00:00<?, ]
+
+[Step 0] Task 1/1: 150
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 27.8s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 27.9s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 1.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0, 1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 2, 2, 2, 2, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=16
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.125, pos=2, neg=14, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.875, termination=user_stop, messages=18
+  [✓] Sample 2: reward=1.000, adv=+0.875, termination=user_stop, messages=20
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.875, 0.875]
+    [Rank 0] Traj 0: VALID - loss=202.0000, assistant_msgs=8, log_prob=-232.00
+    [Rank 0] Traj 1: VALID - loss=244.0000, assistant_msgs=8, log_prob=-280.00
+  [Rank 0] Loss computed: 223.0000, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 0 Summary] loss=223.0000, avg_reward=0.125
+
+[Evaluation after Task 1] Testing all trained domains (0~1)...
+
+[Eval] Testing airline...
+
+[Eval] Starting distributed pass@k evaluation on airline
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 141
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 23.2s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(86.1s) -> success=1/1, @1=1.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for airline:
+  pass@1: 1.000 ± 0.000
+
+[Eval] Testing retail...
+
+[Eval] Starting distributed pass@k evaluation on retail
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 119
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.7s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(28.5s) -> success=0/1, @1=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for retail:
+  pass@1: 0.000 ± 0.000
+[Rank 0] Finished all evaluations, waiting for sync...
+[Sync] All ranks synchronized after evaluation.
+
+[Evaluation Results after Task 1]
+  airline: 1.000
+  retail: 0.000
+[Checkpoint] Saving task 1 checkpoint...
+Saved trajectory buffer to logs/replay/checkpoint_task_1/trajectories.json (2 trajectories)
+Saved metrics to logs/replay/metrics.json
+[Saved] Model checkpoint saved to logs/replay/checkpoints/after_retail
+
+================================================================================
+Experience Replay Statistics for retail
+================================================================================
+Total replay samples used: 0
+Replay samples per domain:
+Buffer sizes:
+  retail: 2
+================================================================================
+
+[Task 1] Completed. Results saved to logs/replay/phase2_training.json
+
+
+============================================================
+[Phase 2] Task 2: Training on instore
+============================================================
+Task 2 (instore):   0%|                                                            | 0/1 [00:00<?, ]
+
+[Step 0] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================

@@ -1,0 +1,108 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                          | 0/100 [00:00<?, ]Traceback (most recent call last):
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+  ✗ Sample 1 failed: Error code: 401 - {'error': {'code': '', 'message': '无效的令牌 (request id: 20260204224519330785515naaphuzO)', 'type': 'new_api_error'}}
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 466, in step
+    user_msg, self.user_state = self.user.generate_next_message(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 328, in generate_next_message
+    return self._generate_next_message(message, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 377, in _generate_next_message
+    raise e
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 359, in _generate_next_message
+    response = self.client.chat.completions.create(**api_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1192, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'code': '', 'message': '无效的令牌 (request id: 20260204224519330785515naaphuzO)', 'type': 'new_api_error'}}
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+  ✗ Sample 2 failed: Error code: 401 - {'error': {'code': '', 'message': '无效的令牌 (request id: 20260204224520262250503xcGkTU2W)', 'type': 'new_api_error'}}
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 466, in step
+    user_msg, self.user_state = self.user.generate_next_message(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 328, in generate_next_message
+    return self._generate_next_message(message, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 377, in _generate_next_message
+    raise e
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py", line 359, in _generate_next_message
+    response = self.client.chat.completions.create(**api_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1192, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'code': '', 'message': '无效的令牌 (request id: 20260204224520262250503xcGkTU2W)', 'type': 'new_api_error'}}
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 1] Task 1/1: 250
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user

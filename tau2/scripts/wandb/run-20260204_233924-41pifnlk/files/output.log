@@ -1,0 +1,73 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   2%|▎             | 2/100 [06:14<5:16:29, , loss=6.5830, reward=0.938, kl=0.0000]
+
+[Step 0] Task 1/1: 144
+  Global stats: mean=0.750, pos=12, neg=4, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.250, termination=user_stop, messages=22
+  [✓] Sample 2: reward=1.000, adv=+0.250, termination=user_stop, messages=14
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.25, 0.25]
+    [Rank 0] Traj 0: VALID - loss=41.1499, assistant_msgs=9, log_prob=-165.00
+    [Rank 0] Traj 1: VALID - loss=59.2500, assistant_msgs=7, log_prob=-237.00
+  [Rank 0] Loss computed: 50.2000, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 0 Summary] loss=50.2000, avg_reward=0.750
+
+[Step 1] Task 1/1: 250
+  Global stats: mean=0.938, pos=15, neg=1, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.062, termination=user_stop, messages=40
+  [✓] Sample 2: reward=1.000, adv=+0.062, termination=user_stop, messages=34
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.0625, 0.0625]
+    [Rank 0] Traj 0: VALID - loss=13.3374, assistant_msgs=16, log_prob=-215.00
+    [Rank 0] Traj 1: VALID - loss=5.9875, assistant_msgs=12, log_prob=-95.00
+  [Rank 0] Loss computed: 9.6625, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 1 Summary] loss=9.6625, avg_reward=0.938
+
+[Step 2] Task 1/1: 74
+  Global stats: mean=0.938, pos=15, neg=1, total=16
+  [✗] Sample 1: reward=0.000, adv=-0.938, termination=user_stop, messages=20
+  [✓] Sample 2: reward=1.000, adv=+0.062, termination=user_stop, messages=22
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[-0.9375, 0.0625]
+    [Rank 0] Traj 0: VALID - loss=-193.1250, assistant_msgs=8, log_prob=-206.00
+    [Rank 0] Traj 1: VALID - loss=16.0498, assistant_msgs=11, log_prob=-260.00
+  [Rank 0] Loss computed: -88.5376, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 2 Summary] loss=-88.5376, avg_reward=0.938
+
+[Step 3] Task 1/1: 43
+  Global stats: mean=0.875, pos=14, neg=2, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.125, termination=user_stop, messages=14
+  [✗] Sample 2: reward=0.000, adv=-0.875, termination=user_stop, messages=22
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.125, -0.875]
+    [Rank 0] Traj 0: VALID - loss=41.0498, assistant_msgs=7, log_prob=-330.00
+    [Rank 0] Traj 1: VALID - loss=-290.5000, assistant_msgs=8, log_prob=-332.00
+  [Rank 0] Loss computed: -124.7251, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 3 Summary] loss=-124.7251, avg_reward=0.875
+
+[Step 4] Task 1/1: 145
+  Global stats: total=16, pos=16, neg=0
+  [✓] Sample 1: reward=1.000, termination=user_stop, messages=38
+  [✓] Sample 2: reward=1.000, termination=user_stop, messages=18
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+[Step 5] Task 1/1: 118
+  warnings.warn(  # warn only once

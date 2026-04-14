@@ -1,0 +1,242 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential1/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 1.5] Single-task baseline evaluation (for FWT)
+[Phase 1.5] Loading from: /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints
+============================================================
+
+[Single-task] Loading retail checkpoint...
+[load_checkpoint] path=/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/retail/model
+[load_checkpoint] safetensor_files=['/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/retail/model/model-00001-of-00003.safetensors', '/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/retail/model/model-00002-of-00003.safetensors', '/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/retail/model/model-00003-of-00003.safetensors']
+[load_checkpoint] bin_files=[]
+[load_checkpoint] Loading 3 safetensor files...
+The tokenizer you are loading from '/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/retail/model' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[load_checkpoint] Checkpoint loaded successfully from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/retail/model
+
+[Eval] Starting distributed pass@k evaluation on retail
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 119
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 17.2s, 10 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(35.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 2/20: 293
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.1s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(29.1s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: 42
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 69.2s, 48 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(82.9s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 4/20: 185
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 35.6s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(36.9s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 5/20: 103
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 38.3s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(51.9s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 6/20: 204
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 37.9s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(38.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 7/20: 173
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 22.9s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(24.8s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 8/20: 284
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.2s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(59.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 86
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 24.7s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(81.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 10/20: 99
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 109.9s, 50 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(110.4s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 11/20: 7
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 28.5s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(69.0s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 12/20: 124
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 14.6s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(29.5s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 13/20: 111
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 20.6s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(48.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 14/20: 69
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.0s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(65.3s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 15/20: 56
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 62.4s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(62.4s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 16/20: 249
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 27.1s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(40.2s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 17/20: 112
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 31.8s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(71.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 18/20: 214
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 46.3s, 40 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(46.6s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 19/20: 265
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 26.2s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(26.4s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 20/20: 152
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.3s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(32.0s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for retail:
+  pass@1: 0.440 ± 0.427
+  pass@2: 0.360 ± 0.413
+  pass@3: 0.305 ± 0.418
+  pass@4: 0.270 ± 0.426
+  pass@5: 0.250 ± 0.433
+
+=== Generalization (single_task_retail) ===
+  reward_mean: 0.4400
+  reward_std: 0.4964
+  tool_accuracy: 0.1826
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.4400
+  pass_at_1_std: 0.4271
+  pass_at_2_mean: 0.3600
+  pass_at_2_std: 0.4128
+  pass_at_3_mean: 0.3050
+  pass_at_3_std: 0.4177
+  pass_at_4_mean: 0.2700
+  pass_at_4_std: 0.4256
+  pass_at_5_mean: 0.2500
+  pass_at_5_std: 0.4330
+  pass_at_k_mean: 0.2700
+  pass_at_k_std: 0.4256
+  k: 4.0000
+
+
+[Phase 1.5 Summary]
+  retail: pass@1=0.440
+
+Results saved to: logs/sequential1/phase1_5_single_domain.json
+Saved metrics to logs/sequential1/metrics.json

@@ -1,0 +1,269 @@
+_wandb:
+    value:
+        cli_version: 0.21.0
+        e:
+            mz7wa9eiwdo0z80h08isjnbyiroyb363:
+                args:
+                    - --phase
+                    - "1"
+                    - --model_name_or_path
+                    - /home/houzhiyan/Qwen3-4B
+                    - --model_dtype
+                    - bfloat16
+                    - --batch_size_per_gpu
+                    - "1"
+                    - --gradient_accumulation_steps
+                    - "1"
+                    - --num_steps_per_task
+                    - "100"
+                    - --learning_rate
+                    - "5e-7"
+                    - --kl_coef
+                    - "0.5"
+                    - --cl_algorithm
+                    - sequential
+                    - --task_order
+                    - airline
+                    - retail
+                    - instore
+                    - ota
+                    - delivery
+                    - telecom
+                    - --log_dir
+                    - logs/sequential
+                    - --wandb_project
+                    - qwen3-4b-cl
+                    - --trajectory_log_interval
+                    - "1"
+                    - --num_samples_per_prompt
+                    - "2"
+                    - --use_flash_attention
+                    - --gradient_checkpointing
+                    - --max_new_tokens
+                    - "1024"
+                    - --seed
+                    - "42"
+                    - --pass_at_k
+                    - "4"
+                    - --num_eval_samples
+                    - "5"
+                    - --num_eval_tasks
+                    - "20"
+                    - --checkpoint_interval
+                    - "20"
+                    - --user_api_base
+                    - https://api.lingleap.com/v1
+                    - --user_api_key
+                    - sk-st5yh98uy1h854ngLMmiDkruIe8pPJPuLtZzCjM2a0qufOO4
+                    - --user_model
+                    - gpt-4.1
+                    - --skip_intermediate_eval
+                    - --resume_from_task
+                    - "1"
+                codePath: AGentCL/src/tau2/scripts/train_grpo_cl.py
+                codePathLocal: train_grpo_cl.py
+                cpu_count: 112
+                cpu_count_logical: 224
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "943934369792"
+                        used: "24963203072"
+                email: houzhiyan2023@ia.ac.cn
+                executable: /home/houzhiyan/anaconda3/envs/agent/bin/python3.11
+                git:
+                    commit: 0f689a2e0fd62fdc0765f07a6511f8ae7860da58
+                    remote: git@github.com:yueluoshuangtian/agent.git
+                gpu: NVIDIA H20
+                gpu_count: 8
+                gpu_nvidia:
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-e5ca09c2-931c-1bb3-3c1f-38fc2d8cf843
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-b1c96237-9907-fcc4-003e-dab95fe7ac0d
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-a2f91176-d33f-5f51-f4fd-8eb39567b867
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-5212601e-546e-47ab-54ef-6aed724639f1
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-7a3738c1-8a18-0c3a-77b7-ded42224f0e2
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-1f4185f3-0367-adf2-0fb3-a6baeafd1b90
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-77f7aab3-ec0e-f14d-01a5-983f8a3ae482
+                    - architecture: Hopper
+                      cudaCores: 9984
+                      memoryTotal: "102625181696"
+                      name: NVIDIA H20
+                      uuid: GPU-8f5bf1be-8020-ab08-58b7-94e3b6e0a9ff
+                host: gpu-node9
+                memory:
+                    total: "270002761728"
+                os: Linux-5.15.0-136-generic-x86_64-with-glibc2.35
+                program: /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py
+                python: CPython 3.11.13
+                root: /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts
+                startedAt: "2026-02-05T02:51:19.729935Z"
+                writerId: mz7wa9eiwdo0z80h08isjnbyiroyb363
+        m: []
+        python_version: 3.11.13
+        t:
+            "1":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 71
+                - 95
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 71
+                - 95
+            "3":
+                - 13
+                - 16
+            "4": 3.11.13
+            "5": 0.21.0
+            "6": 4.57.6
+            "12": 0.21.0
+            "13": linux-x86_64
+batch_size_per_gpu:
+    value: 1
+checkpoint_interval:
+    value: 20
+cl_algorithm:
+    value: sequential
+clip_range:
+    value: 0.2
+eval_interval:
+    value: 5
+gamma:
+    value: 1
+gradient_accumulation_steps:
+    value: 1
+gradient_checkpointing:
+    value: true
+kl_coef:
+    value: 0.5
+learning_rate:
+    value: 5e-07
+local_rank:
+    value: 0
+log_dir:
+    value: logs/sequential
+log_interval:
+    value: 10
+max_grad_norm:
+    value: 1
+max_new_tokens:
+    value: 1024
+max_tasks_per_domain:
+    value: null
+model_dtype:
+    value: bfloat16
+model_name_or_path:
+    value: /home/houzhiyan/Qwen3-4B
+num_eval_samples:
+    value: 5
+num_eval_tasks:
+    value: 20
+num_samples_per_prompt:
+    value: 2
+num_steps_per_task:
+    value: 100
+pass_at_k:
+    value: 4
+replay_buffer_size:
+    value: 1000
+replay_ratio:
+    value: 0.2
+resume_from_checkpoint:
+    value: null
+resume_from_eval_domain:
+    value: null
+resume_from_task:
+    value: 1
+save_interval:
+    value: 10
+save_trajectory_logs:
+    value: true
+seed:
+    value: 42
+single_domain_checkpoint_dir:
+    value: null
+skip_intermediate_eval:
+    value: true
+skip_training_for_resume_task:
+    value: false
+task_order:
+    value:
+        - airline
+        - retail
+        - instore
+        - ota
+        - delivery
+        - telecom
+temperature:
+    value: 0.7
+train_split:
+    value: 0.8
+trajectory_log_interval:
+    value: 1
+use_flash_attention:
+    value: true
+use_local_user_model:
+    value: false
+use_progress_bar:
+    value: true
+user_api_base:
+    value: https://api.lingleap.com/v1
+user_api_key:
+    value: sk-st5yh98uy1h854ngLMmiDkruIe8pPJPuLtZzCjM2a0qufOO4
+user_api_max_retries:
+    value: 3
+user_api_timeout:
+    value: 60
+user_model:
+    value: gpt-4.1
+user_model_temperature:
+    value: 0
+verbose:
+    value: false
+wandb_entity:
+    value: null
+wandb_mode:
+    value: null
+wandb_project:
+    value: qwen3-4b-cl
+wandb_run_name:
+    value: null
+wandb_tags:
+    value: null
+warmup_steps:
+    value: 10
+world_size:
+    value: 8

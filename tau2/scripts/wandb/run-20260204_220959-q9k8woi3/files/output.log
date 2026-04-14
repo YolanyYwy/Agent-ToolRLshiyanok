@@ -1,0 +1,18 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['instore', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on instore
+============================================================
+Task 0 (instore):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 10826016
+  → Each rank generating 2 trajectories...
+  [Sample 1/2] Starting...
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.

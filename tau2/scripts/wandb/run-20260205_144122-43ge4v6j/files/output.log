@@ -1,0 +1,124 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+[load_checkpoint] path=logs/sequential/checkpoints/after_retail
+[load_checkpoint] safetensor_files=['logs/sequential/checkpoints/after_retail/model-00001-of-00003.safetensors', 'logs/sequential/checkpoints/after_retail/model-00002-of-00003.safetensors', 'logs/sequential/checkpoints/after_retail/model-00003-of-00003.safetensors']
+[load_checkpoint] bin_files=[]
+[load_checkpoint] Loading 3 safetensor files...
+The tokenizer you are loading from 'logs/sequential/checkpoints/after_retail' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[load_checkpoint] Checkpoint loaded successfully from logs/sequential/checkpoints/after_retail
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+[Resume] Starting from task 1 (retail)
+
+[Skip] Task 0 (airline) - already completed
+
+============================================================
+[Phase 2] Task 1: Training on retail
+============================================================
+Task 1 (retail):   0%|                                                           | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 150
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 26.1s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 24.6s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 1.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0, 1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 2, 2, 2, 2, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=16
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.125, pos=2, neg=14, total=16
+  [✓] Sample 1: reward=1.000, adv=+0.875, termination=user_stop, messages=22
+  [✓] Sample 2: reward=1.000, adv=+0.875, termination=user_stop, messages=20
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.875, 0.875]
+    [Rank 0] Traj 0: VALID - loss=1068.0000, assistant_msgs=9, log_prob=-2592.00
+    [Rank 0] Traj 1: VALID - loss=1390.0000, assistant_msgs=8, log_prob=-3344.00
+  [Rank 0] Loss computed: 1229.0000, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 0 Summary] loss=1229.0000, avg_reward=0.125
+
+[Step 1] Task 1/1: 288
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 20.0s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 16.7s, 14 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 1.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0, 1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 2, 2, 2, 2, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=16
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=16, pos=16, neg=0
+  [✓] Sample 1: reward=1.000, termination=user_stop, messages=16
+  [✓] Sample 2: reward=1.000, termination=user_stop, messages=14
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+[Step 2] Task 1/1: 177
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 19.3s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 24.4s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...

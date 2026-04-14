@@ -1,0 +1,945 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['instore', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on instore
+============================================================
+Task 0 (instore):   0%|                                                          | 0/100 [00:00<?, ]Traceback (most recent call last):
+
+[Step 0] Task 1/1: 10826016
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hello, I’d like some help finding a place for hair care near my office. I’m looking for a package that includes a scalp massage and a protein correction treatment, since my hair is a bit dry. The salo...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 2012, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I’d like some help finding a place for hair care near my office. I’m looking for a package that includes a scalp massage and a protein correction treatment, since my hair is a bit dry. Can you hel...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1916, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 1] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: I want to find a yoga studio near my home for my mom to start learning yoga. The environment should be elegant, teachers need to be professional, and classes should be available on weekdays. It can't ...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 2015, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: I want to find a yoga studio near my home for my mom to start learning yoga. The environment should be elegant, teachers need to be professional, and classes should be available on weekdays. It can't ...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 2002, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 2] Task 1/1: 10826100
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I want to plan a fun afternoon with my roommates. Can you help me find a trendy play hall nearby that has both VR games and a billiards hall? We want to go at 2 PM and just play for about 4 hours.
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1912, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I want to plan a fun afternoon with my three roommates. Can you help me find a trendy play hall nearby that has both VR games and a billiards hall? We want to book for 2 PM and just need 4 voucher...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1918, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 3] Task 1/1: 10826005
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi there! I’m planning to play a horror-themed murder mystery game this Friday and I want to check if there are any venues nearby that offer carpooling service. Also, I’m interested in buying a packag...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1932, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I want to play a horror-themed murder mystery game this Friday and I’m looking for a nearby venue that offers carpooling. I also want to buy a package that includes both the script and a tea set, ...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 2021, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 4] Task 1/1: 10826240
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hello, I’d like some help finding a Fujian restaurant near my home in Hexi District, Tianjin. I’m planning a family dinner for my mother’s birthday tomorrow. Could you recommend a top-rated place with...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1974, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hello, I’d like some help finding a Fujian restaurant near my home in Hexi District, Tianjin. I’m planning a family dinner for my mother’s birthday tomorrow and want to make a reservation. Can you ass...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1906, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_4...
+Saved trajectory buffer to logs/sequential/checkpoint_task_0_step_4/trajectories.json (0 trajectories)
+Saved metrics to logs/sequential/metrics.json
+[Checkpoint] Step 4 checkpoint saved.
+[Checkpoint] Removed old checkpoint: checkpoint_task_0_step_4
+[Checkpoint] Removed old checkpoint: checkpoint_task_0_step_14
+
+[Step 5] Task 1/1: 10826060
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help with a few things today. First, I want to find a place where I can learn to play the guzheng. I’m a total beginner, so I’m looking for a store that offers beginner lessons, prefer...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1997, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help with a few things. First, I'm looking for a place where I can learn guzheng as a beginner. I want a package that includes using the instrument and basic fingering lessons, prefera...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 2061, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 6] Task 1/1: 10826010
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need to make some changes to my booking. Yesterday I bought a single person escape room ticket, but now my friend wants to join me tomorrow afternoon. I want to switch to a two-person package fo...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1999, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need to make some changes to my booking. I bought a single-person escape room ticket yesterday, but now my friend wants to join me tomorrow afternoon. I want to switch to a two-person package fo...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 2004, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 7] Task 1/1: 10826110
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hello, I’d like some help planning an activity and dinner for Qingming Festival. I want to find a bakery near my home where my mother, sister, and I can experience making rice balls together. The bake...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1983, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I’d like some help planning an activity for Qingming Festival. I want to find a bakery near my home where my mother, sister, and I can experience making rice balls. The bakery should be within thr...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1975, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 8] Task 1/1: 10826101
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I’d like to ask about your DIY aromatherapy candle experience packages. I’m interested in a single person package, and I’d love to make a candle in the relief dried flower style. Is there teacher ...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1910, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I’d like to ask about your DIY aromatherapy candle experience packages. I’m interested in making a candle in the relief dried flower style, and I’d like to have a teacher guide me through the proc...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1924, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 9] Task 1/1: 10826016
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hello, I need some help finding a place for hair care near my office. I’m looking for a package that includes a scalp massage and a protein correction treatment, since my hair is a bit dry. The salon ...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1988, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help finding a place for hair care near my office. I’m looking for a package that includes a scalp massage and a protein correction treatment, since my hair is a bit dry. Can you help ...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1908, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_9...
+Saved trajectory buffer to logs/sequential/checkpoint_task_0_step_9/trajectories.json (0 trajectories)
+Saved metrics to logs/sequential/metrics.json
+[Checkpoint] Step 9 checkpoint saved.
+[Checkpoint] Removed old checkpoint: checkpoint_task_0_step_9
+
+[Step 10] Task 1/1: 10826110
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I’d like some help planning an activity for Qingming Festival. I want to find a bakery near my home where my mother, sister, and I can experience making rice balls. The bakery should be within thr...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1972, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hello, I’d like some help planning an activity and dinner for Qingming Festival. I want to find a bakery near my home where my mother, sister, and I can experience making rice balls. The bakery should...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1972, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 11] Task 1/1: 10826306
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help planning my child's 5th birthday tomorrow. I'm looking for a nice cartoon-themed family restaurant nearby that can host a birthday party for us. Can you help me with that?
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1903, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I’d like some help planning my child’s 5th birthday party for tomorrow. I want to find a nice cartoon-themed family restaurant nearby that can host a birthday celebration. Can you help me with tha...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1904, max_new_tokens: 1024
+  ✗ Sample 2 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    outputs[0][inputs.input_ids.shape[1]:],
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 12] Task 1/1: 10826045
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user
+    User: Hi, I need some help planning a dinner and evening out for a friend visiting Chengdu tonight. Can you recommend a hot pot restaurant within 2km of South Railway Station that offers a butter hot pot ba...
+
+  [Step 2] user -> agent
+[Agent] Input tokens: 1954, max_new_tokens: 1024
+  ✗ Sample 1 failed: 'dict' object has no attribute 'input_ids'
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 346, in generate_responses
+    simulation_run = self._run_orchestrator_with_logging(orchestrator)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 394, in _run_orchestrator_with_logging
+    orchestrator.step()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/orchestrator/orchestrator.py", line 484, in step
+    agent_msg, self.agent_state = self.agent.generate_next_message(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/agent/llm_agent.py", line 108, in generate_next_message
+    assistant_message = generate(
+                        ^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 208, in generate
+    return generate_local(
+           ^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/utils/llm_utils.py", line 597, in generate_local
+    output_len = outputs.shape[1] - input_len
+                   ^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'input_ids'
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+
+  [Step 0] Initial message from Agent:
+    Agent: Hi! How can I help you today?
+
+  [Step 1] agent -> user

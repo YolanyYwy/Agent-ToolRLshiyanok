@@ -1,0 +1,3876 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential1/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'delivery', 'ota']
+[Resume] Loaded previous results from logs/sequential1/phase2_training.json
+[Resume] performance_matrix keys: [0, 1]
+
+[Resume] Starting from task 2 (instore)
+
+[Skip] Task 0 (airline) - already completed
+
+[Skip] Task 1 (retail) - already completed
+
+============================================================
+[Phase 2] Task 2: Training on instore
+============================================================
+Task 2 (instore):   0%|                                                          | 0/100 [00:00<?, ]
+[Domain Switch] Resetting optimizer for new domain: instore
+[PolicyModel] Resetting optimizer state...
+[PolicyModel] Optimizer reset complete.
+
+[Step 0] Task 1/1: 10826016
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 249.0s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 67.4s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 1] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 121.1s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 80.4s, 16 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 2] Task 1/1: 10826100
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 182.0s, 52 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 211.0s, 36 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.2702702702702703
+  [Rank 0] Phase 2 done. local_rewards=[0.2702702702702703]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  [✗] Sample 1: reward=0.270, termination=max_steps, messages=52
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.2702702581882477]
+
+[Step 3] Task 1/1: 10826010
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 29.5s, 24 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 110.0s, 52 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 2, 1, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.308, pos=3, neg=2, total=5
+  [✗] Sample 1: reward=0.000, adv=-0.308, termination=user_stop, messages=24
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=10, advantages=[-0.3081080913543701]
+    [Rank 0] Traj 0: VALID - loss=-41.9027, assistant_msgs=9, log_prob=-136.00
+    [Rank 0] Padding 5 dummy forwards (actual=5, required=10)
+  [Rank 0] Loss computed: -41.9027, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 3 Summary] loss=-41.9027, avg_reward=0.308
+
+[Step 4] Task 1/1: 10826110
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 144.4s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 180.7s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 5] Task 1/1: 10826110
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 140.0s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 258.2s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 2, 0, 2, 1, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=7
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.257, pos=4, neg=3, total=7
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 5 Summary] loss=0.0000, avg_reward=0.257
+
+[Step 6] Task 1/1: 10826306
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 213.2s, 24 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 131.4s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 2, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 7] Task 1/1: 10826010
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 76.8s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 59.7s, 44 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 0, 0, 0, 1, 0, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.095, pos=1, neg=3, total=4
+  [✗] Sample 1: reward=0.000, adv=-0.095, termination=max_steps, messages=51
+  [✗] Sample 2: reward=0.000, adv=-0.095, termination=user_stop, messages=44
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[-0.095238097012043, -0.095238097012043]
+    [Rank 0] Traj 0: VALID - loss=-16.7857, assistant_msgs=18, log_prob=-171.00
+    [Rank 0] Traj 1: VALID - loss=-11.0833, assistant_msgs=16, log_prob=-119.00
+  [Rank 0] Loss computed: -13.9345, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 7 Summary] loss=-13.9345, avg_reward=0.095
+
+[Step 8] Task 1/1: 10826076
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 77.0s, 46 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 106.1s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.5454545454545454
+  [Rank 0] Phase 2 done. local_rewards=[0.5454545454545454]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  [✓] Sample 1: reward=0.545, termination=user_stop, messages=46
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.5454545617103577]
+
+[Step 9] Task 1/1: 10826058
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 108.1s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 67.3s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 10] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 111.4s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 113.8s, 16 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 2, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=3, pos=0, neg=3
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0]
+
+[Step 11] Task 1/1: 10826082
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 168.8s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 76.2s, 40 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.4
+  [Rank 0] Phase 2 done. local_rewards=[0.4]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 1, 2, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.207, pos=2, neg=3, total=5
+  [✗] Sample 1: reward=0.400, adv=+0.193, termination=user_stop, messages=40
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=10, advantages=[0.19272726774215698]
+    [Rank 0] Traj 0: WARNING - ref_log_probs empty, using 0 as baseline
+    [Rank 0] Traj 0: VALID - loss=0.0000, assistant_msgs=7, log_prob=-0.00
+    [Rank 0] Padding 5 dummy forwards (actual=5, required=10)
+  [Rank 0] Loss computed: 0.0000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 11 Summary] loss=0.0000, avg_reward=0.207
+
+[Step 12] Task 1/1: 10826129
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 146.1s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 138.3s, 26 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 2, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 13] Task 1/1: 10826057
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 154.2s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 143.6s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 2, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 14] Task 1/1: 10826084
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 20.1s, 14 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 90.4s, 34 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 1, 2, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.125, pos=1, neg=3, total=4
+  [✗] Sample 1: reward=0.000, adv=-0.125, termination=user_stop, messages=14
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=10, advantages=[-0.125]
+    [Rank 0] Traj 0: VALID - loss=-37.2500, assistant_msgs=7, log_prob=-290.00
+    [Rank 0] Padding 5 dummy forwards (actual=5, required=10)
+  [Rank 0] Loss computed: -37.2500, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 14 Summary] loss=-37.2500, avg_reward=0.125
+
+[Step 15] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 192.2s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 101.7s, 28 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 1, 2, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.154, pos=2, neg=1, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 15 Summary] loss=0.0000, avg_reward=0.154
+
+[Step 16] Task 1/1: 10826017
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 62.2s, 50 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 86.9s, 36 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 1, 0, 0, 0, 1, 2, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.122, pos=2, neg=3, total=5
+  [✗] Sample 1: reward=0.000, adv=-0.122, termination=user_stop, messages=50
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=10, advantages=[-0.12242424488067627]
+    [Rank 0] Traj 0: VALID - loss=-29.1473, assistant_msgs=18, log_prob=-234.00
+    [Rank 0] Padding 5 dummy forwards (actual=5, required=10)
+  [Rank 0] Loss computed: -29.1473, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 16 Summary] loss=-29.1473, avg_reward=0.122
+
+[Step 17] Task 1/1: 10826306
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 146.3s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 200.8s, 28 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 2, 0, 0, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.103, pos=3, neg=2, total=5
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 17 Summary] loss=0.0000, avg_reward=0.103
+
+[Step 18] Task 1/1: 10826084
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 36.2s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 13.0s, 10 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 0, 1, 0, 1, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.172, pos=2, neg=3, total=5
+  [✗] Sample 1: reward=0.000, adv=-0.172, termination=user_stop, messages=22
+  [✗] Sample 2: reward=0.000, adv=-0.172, termination=user_stop, messages=10
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[-0.17166666686534882, -0.17166666686534882]
+    [Rank 0] Traj 0: VALID - loss=-90.8933, assistant_msgs=11, log_prob=-512.00
+    [Rank 0] Traj 1: VALID - loss=-31.7433, assistant_msgs=5, log_prob=-182.00
+  [Rank 0] Loss computed: -61.3183, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 18 Summary] loss=-61.3183, avg_reward=0.172
+
+[Step 19] Task 1/1: 10826060
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 260.7s, 34 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 118.4s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 2, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=3, pos=0, neg=3
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0]
+
+[Step 20] Task 1/1: 10826110
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 195.8s, 30 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 186.3s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 1, 0, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.186, pos=2, neg=1, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=5, advantages=[]
+    [Rank 0] Padding 5 dummy forwards (actual=0, required=5)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 20 Summary] loss=0.0000, avg_reward=0.186
+
+[Step 21] Task 1/1: 10826206
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 327.4s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 210.5s, 51 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.062, pos=1, neg=1, total=2
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=5, advantages=[]
+    [Rank 0] Padding 5 dummy forwards (actual=0, required=5)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 21 Summary] loss=0.0000, avg_reward=0.062
+
+[Step 22] Task 1/1: 10826254
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 136.4s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 133.5s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.30000001192092896]
+
+[Step 23] Task 1/1: 10826014
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 276.6s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 142.2s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 2, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 24] Task 1/1: 10826054
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 161.4s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 180.1s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 25] Task 1/1: 10826033
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 186.8s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 144.0s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 2, 1, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.047, pos=1, neg=3, total=4
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=8, advantages=[]
+    [Rank 0] Padding 8 dummy forwards (actual=0, required=8)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 25 Summary] loss=0.0000, avg_reward=0.047
+
+[Step 26] Task 1/1: 10826021
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 49.8s, 36 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 97.0s, 40 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.3
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 0.05
+  [Rank 0] Phase 2 done. local_rewards=[0.3, 0.05]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 0, 0, 0, 2, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.088, pos=2, neg=2, total=4
+  [✗] Sample 1: reward=0.300, adv=+0.212, termination=too_many_errors, messages=36
+  [✗] Sample 2: reward=0.050, adv=-0.038, termination=user_stop, messages=40
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[0.21249999105930328, -0.03750000149011612]
+    [Rank 0] Traj 0: WARNING - ref_log_probs empty, using 0 as baseline
+    [Rank 0] Traj 0: VALID - loss=0.0000, assistant_msgs=6, log_prob=-0.00
+    [Rank 0] Traj 1: WARNING - ref_log_probs empty, using 0 as baseline
+    [Rank 0] Traj 1: VALID - loss=-0.0000, assistant_msgs=7, log_prob=-0.00
+  [Rank 0] Loss computed: 0.0000, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 26 Summary] loss=0.0000, avg_reward=0.088
+
+[Step 27] Task 1/1: 10826030
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 18.9s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 14.3s, 12 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 0, 0, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.021, pos=1, neg=2, total=3
+  [✗] Sample 1: reward=0.000, adv=-0.021, termination=user_stop, messages=16
+  [✗] Sample 2: reward=0.000, adv=-0.021, termination=user_stop, messages=12
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[-0.02083333395421505, -0.02083333395421505]
+    [Rank 0] Traj 0: VALID - loss=-2.2500, assistant_msgs=8, log_prob=-156.00
+    [Rank 0] Traj 1: VALID - loss=-3.8958, assistant_msgs=6, log_prob=-211.00
+  [Rank 0] Loss computed: -3.0729, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 27 Summary] loss=-3.0729, avg_reward=0.021
+
+[Step 28] Task 1/1: 10826059
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 119.6s, 44 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 54.8s, 52 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 TIMEOUT after 60s, using default reward 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 1, 0, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.083, pos=2, neg=1, total=3
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=5, advantages=[-0.0833333358168602]
+    [Rank 0] Traj 0: VALID - loss=-20.7500, assistant_msgs=19, log_prob=-237.00
+  [Rank 0] Loss computed: -20.7500, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 28 Summary] loss=-20.7500, avg_reward=0.083
+
+[Step 29] Task 1/1: 10826064
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 143.2s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 142.7s, 28 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 30] Task 1/1: 10826015
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 208.6s, 36 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 203.7s, 34 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 1, 0, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 31] Task 1/1: 10826206
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 160.1s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 146.4s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 32] Task 1/1: 10826289
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 30.6s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 114.7s, 34 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.3333333333333333
+  [Rank 0] Phase 2 done. local_rewards=[0.3333333333333333]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.167, pos=1, neg=1, total=2
+  [✗] Sample 1: reward=0.333, adv=+0.167, termination=user_stop, messages=26
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=5, advantages=[0.1666666567325592]
+    [Rank 0] Traj 0: VALID - loss=29.5000, assistant_msgs=9, log_prob=-180.00
+  [Rank 0] Loss computed: 29.5000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 32 Summary] loss=29.5000, avg_reward=0.167
+
+[Step 33] Task 1/1: 10826007
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 212.7s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 250.4s, 32 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 1, 0, 0, 2, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.150, pos=1, neg=2, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 33 Summary] loss=0.0000, avg_reward=0.150
+
+[Step 34] Task 1/1: 10826080
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 139.8s, 34 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 119.8s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 1, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 35] Task 1/1: 10826022
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 120.1s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 122.1s, 52 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 2, 1, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.028, pos=1, neg=2, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 35 Summary] loss=0.0000, avg_reward=0.028
+
+[Step 36] Task 1/1: 10826297
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 188.0s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 118.0s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 2, 0, 1, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.111, pos=1, neg=2, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 36 Summary] loss=0.0000, avg_reward=0.111
+
+[Step 37] Task 1/1: 10826028
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 169.1s, 48 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 154.6s, 46 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 38] Task 1/1: 10826277
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 38.7s, 44 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 67.0s, 38 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 0, 2, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.100, pos=1, neg=3, total=4
+  [✗] Sample 1: reward=0.000, adv=-0.100, termination=too_many_errors, messages=44
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=10, advantages=[-0.10000000149011612]
+    [Rank 0] Traj 0: VALID - loss=-30.4000, assistant_msgs=12, log_prob=-304.00
+    [Rank 0] Padding 5 dummy forwards (actual=5, required=10)
+  [Rank 0] Loss computed: -30.4000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 38 Summary] loss=-30.4000, avg_reward=0.100
+
+[Step 39] Task 1/1: 10826011
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 35.2s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 51.3s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 0, 0, 0, 1, 0, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=7
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.036, pos=1, neg=6, total=7
+  [✗] Sample 1: reward=0.000, adv=-0.036, termination=user_stop, messages=26
+  [✗] Sample 2: reward=0.000, adv=-0.036, termination=user_stop, messages=30
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[-0.0357142873108387, -0.0357142873108387]
+    [Rank 0] Traj 0: VALID - loss=-8.0714, assistant_msgs=9, log_prob=-198.00
+    [Rank 0] Traj 1: VALID - loss=-6.5714, assistant_msgs=10, log_prob=-156.00
+  [Rank 0] Loss computed: -7.3214, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 39 Summary] loss=-7.3214, avg_reward=0.036
+
+[Step 40] Task 1/1: 10826030
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 105.3s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 116.0s, 38 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 2, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 41] Task 1/1: 10826045
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 93.1s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 23.8s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  [✗] Sample 1: reward=0.000, termination=user_stop, messages=20
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 42] Task 1/1: 10826080
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 134.4s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 106.5s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 1, 0, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.074, pos=1, neg=1, total=2
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=5, advantages=[]
+    [Rank 0] Padding 5 dummy forwards (actual=0, required=5)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 42 Summary] loss=0.0000, avg_reward=0.074
+
+[Step 43] Task 1/1: 10826289
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 160.4s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 136.1s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 44] Task 1/1: 10826045
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 120.3s, 32 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 121.2s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 2, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 45] Task 1/1: 10826254
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 247.2s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 67.8s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 2, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.043, pos=1, neg=2, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 45 Summary] loss=0.0000, avg_reward=0.043
+
+[Step 46] Task 1/1: 10826206
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 262.1s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 399.9s, 42 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 2, 2, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.062, pos=2, neg=3, total=5
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 46 Summary] loss=0.0000, avg_reward=0.062
+
+[Step 47] Task 1/1: 10826027
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 57.9s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 168.9s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 2, 2, 2, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=6
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=6, pos=0, neg=6
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+[Step 48] Task 1/1: 10826059
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 95.1s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 54.4s, 38 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 TIMEOUT after 60s, using default reward 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 1, 2, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=7
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.034, pos=2, neg=5, total=7
+  [✗] Sample 1: reward=0.000, adv=-0.034, termination=max_steps, messages=51
+  [Rank 0] Computing GRPO loss for 2 trajectories, local_forwards=10, synced_forwards=10, advantages=[-0.03401360660791397, -0.03401360660791397]
+    [Rank 0] Traj 0: WARNING - ref_log_probs empty, using 0 as baseline
+    [Rank 0] Traj 0: VALID - loss=-0.0000, assistant_msgs=21, log_prob=-0.00
+    [Rank 0] Traj 1: VALID - loss=-10.6599, assistant_msgs=12, log_prob=-284.00
+  [Rank 0] Loss computed: -5.3299, num_valid=2
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 48 Summary] loss=-5.3299, avg_reward=0.034
+
+[Step 49] Task 1/1: 10826297
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 239.9s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 152.9s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 1, 2, 2, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=6
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.105, pos=2, neg=4, total=6
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 49 Summary] loss=0.0000, avg_reward=0.105
+
+[Step 50] Task 1/1: 10826129
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 142.8s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 204.9s, 44 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 2, 0, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=6
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=6, pos=0, neg=6
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+[Step 51] Task 1/1: 10826322
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 290.1s, 32 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 257.2s, 36 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 2, 0, 2, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=6
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=6, pos=0, neg=6
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+[Step 52] Task 1/1: 10826014
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 124.4s: Error code: 400 - {'error': {'message': "The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: ip:port (request id: 2026020608302219013625846416288)", 'type': 'upstream_error', 'param': 'prompt', 'code': 'content_filter'}}
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2 failed in 97.0s: Error code: 400 - {'error': {'message': "The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: ip:port (request id: 20260206083145995725450734820)", 'type': 'upstream_error', 'param': 'prompt', 'code': 'content_filter'}}
+  [Rank 0] All 2 samples done, got 0 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 2, 0, 0, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.067, pos=1, neg=4, total=5
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 52 Summary] loss=0.0000, avg_reward=0.067
+
+[Step 53] Task 1/1: 10826013
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 463.4s, 40 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 232.9s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 1, 0, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.064, pos=1, neg=3, total=4
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 53 Summary] loss=0.0000, avg_reward=0.064
+
+[Step 54] Task 1/1: 10826003
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 180.0s, 38 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 245.1s, 32 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 55] Task 1/1: 10826067
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 196.5s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 240.8s, 36 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 56] Task 1/1: 10826033
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 132.3s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 215.9s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 57] Task 1/1: 10826276
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 209.7s, 40 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 146.7s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 58] Task 1/1: 10826064
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 145.8s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 129.9s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 59] Task 1/1: 10826100
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 214.3s, 46 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 235.3s, 32 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 2, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 60] Task 1/1: 10826129
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 136.1s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 138.7s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 1, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.4166666567325592]
+
+[Step 61] Task 1/1: 10826004
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 163.0s, 38 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 85.2s, 34 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.0833333358168602]
+
+[Step 62] Task 1/1: 10826206
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 259.4s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 330.5s, 34 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 63] Task 1/1: 10826003
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 158.5s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 164.4s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 64] Task 1/1: 10826002
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 162.3s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 127.0s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 2, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=3, pos=3, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.5, 0.10000000149011612, 0.5]
+
+[Step 65] Task 1/1: 10826005
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 268.2s, 50 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 183.1s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 66] Task 1/1: 10826246
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 207.6s, 50 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 115.6s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.20000000298023224]
+
+[Step 67] Task 1/1: 10826063
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 155.8s, 24 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 104.8s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 68] Task 1/1: 10826045
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 70.5s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 86.7s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 69] Task 1/1: 10826101
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 204.5s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 183.8s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 70] Task 1/1: 10826241
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 90.3s, 14 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 140.9s, 16 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 71] Task 1/1: 10826009
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 247.7s, 32 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 182.8s, 51 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.56
+  [Rank 0] Phase 2 done. local_rewards=[0.56]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.280, pos=1, neg=1, total=2
+  [✓] Sample 1: reward=0.560, adv=+0.280, termination=max_steps, messages=51
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=5, advantages=[0.2800000011920929]
+    [Rank 0] Traj 0: WARNING - ref_log_probs empty, using 0 as baseline
+    [Rank 0] Traj 0: VALID - loss=0.0000, assistant_msgs=16, log_prob=-0.00
+  [Rank 0] Loss computed: 0.0000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 71 Summary] loss=0.0000, avg_reward=0.280
+
+[Step 72] Task 1/1: 10826241
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 304.3s, 30 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 107.4s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 1, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 73] Task 1/1: 10826306
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 173.7s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 209.0s, 28 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 2, 1, 1, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.036, pos=1, neg=4, total=5
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 73 Summary] loss=0.0000, avg_reward=0.036
+
+[Step 74] Task 1/1: 10826041
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 67.0s, 24 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 123.4s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 75] Task 1/1: 10826043
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 260.8s, 34 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 92.3s, 44 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 2, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=3, pos=0, neg=3
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0]
+
+[Step 76] Task 1/1: 10826059
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 46.5s, 30 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 98.8s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=0, neg=1
+  [✗] Sample 1: reward=0.000, termination=user_stop, messages=30
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0]
+
+[Step 77] Task 1/1: 10826035
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 142.4s, 30 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 174.3s, 28 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 78] Task 1/1: 10826021
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 163.2s, 46 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 149.0s, 38 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 2, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.433, pos=1, neg=1, total=2
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 78 Summary] loss=0.0000, avg_reward=0.433
+
+[Step 79] Task 1/1: 10826240
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 43.2s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 115.2s, 52 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 TIMEOUT after 60s, using default reward 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 2, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=4, pos=0, neg=4
+  [✗] Sample 1: reward=0.000, termination=user_stop, messages=28
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0, 0.0, 0.0]
+
+[Step 80] Task 1/1: 10826100
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 131.9s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 287.7s, 40 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.35135135135135137
+  [Rank 0] Phase 2 done. local_rewards=[0.35135135135135137]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 2, 2, 0, 0, 2, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=7
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.174, pos=3, neg=4, total=7
+  [✗] Sample 1: reward=0.351, adv=+0.177, termination=max_steps, messages=51
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=10, advantages=[0.1773487776517868]
+    [Rank 0] Traj 0: WARNING - ref_log_probs empty, using 0 as baseline
+    [Rank 0] Traj 0: VALID - loss=0.0000, assistant_msgs=18, log_prob=-0.00
+    [Rank 0] Padding 5 dummy forwards (actual=5, required=10)
+  [Rank 0] Loss computed: 0.0000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 80 Summary] loss=0.0000, avg_reward=0.174
+
+[Step 81] Task 1/1: 10826002
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 66.0s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 140.9s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 82] Task 1/1: 10826064
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 121.5s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 113.6s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 83] Task 1/1: 10826021
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 150.5s, 42 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 148.3s, 22 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 1, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.143, pos=1, neg=1, total=2
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=5, advantages=[]
+    [Rank 0] Padding 5 dummy forwards (actual=0, required=5)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 83 Summary] loss=0.0000, avg_reward=0.143
+
+[Step 84] Task 1/1: 10826344
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 107.6s, 30 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2 failed in 108.2s: AssistantMessage must have either content or tool calls. Got UserMessage
+timestamp: 2026-02-06T13:32:15.701287
+content:
+cost: 0.0
+  [Rank 0] All 2 samples done, got 1 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 2, 0, 0, 2]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.067, pos=2, neg=2, total=4
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 84 Summary] loss=0.0000, avg_reward=0.067
+
+[Step 85] Task 1/1: 10826057
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 106.7s, 16 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 131.8s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 1, 2, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.120, pos=2, neg=3, total=5
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 85 Summary] loss=0.0000, avg_reward=0.120
+
+[Step 86] Task 1/1: 10826344
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 289.7s, 48 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 195.6s, 38 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 2, 0, 1, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=4
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.129, pos=2, neg=2, total=4
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 86 Summary] loss=0.0000, avg_reward=0.129
+
+[Step 87] Task 1/1: 10826066
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 568.9s, 46 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 254.2s, 51 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 1, 2, 1, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=5
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.107, pos=2, neg=3, total=5
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 87 Summary] loss=0.0000, avg_reward=0.107
+
+[Step 88] Task 1/1: 10826297
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 122.9s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 95.9s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 1, 1, 1, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.200, pos=1, neg=2, total=3
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=5, advantages=[]
+    [Rank 0] Padding 5 dummy forwards (actual=0, required=5)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 88 Summary] loss=0.0000, avg_reward=0.200
+
+[Step 89] Task 1/1: 10826005
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 182.0s, 28 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 108.8s, 36 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 1, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.6000000238418579]
+
+[Step 90] Task 1/1: 10826240
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 202.4s, 22 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 178.4s, 52 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 2, 2, 1, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=6
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.033, pos=1, neg=5, total=6
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=10, advantages=[]
+    [Rank 0] Padding 10 dummy forwards (actual=0, required=10)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 90 Summary] loss=0.0000, avg_reward=0.033
+
+[Step 91] Task 1/1: 10826105
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 39.0s, 26 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 76.6s, 28 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 2 trajectories...
+    [Rank 0] Computing reward for trajectory 1/2...
+    [Rank 0] Trajectory 1 reward: 0.0
+    [Rank 0] Computing reward for trajectory 2/2...
+    [Rank 0] Trajectory 2 TIMEOUT after 60s, using default reward 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0, 0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=2)...
+    [Rank 0] all_gather step 1 done: all_counts=[2, 0, 0, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=0, neg=2
+  [✗] Sample 1: reward=0.000, termination=too_many_errors, messages=26
+  ⏭ Skipping task update: all negative (no learning signal)
+    All rewards across ranks: [0.0, 0.0]
+
+[Step 92] Task 1/1: 10826041
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 103.5s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 143.1s, 26 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 1, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.10000000149011612]
+
+[Step 93] Task 1/1: 10826110
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 152.1s, 24 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2 failed in 218.4s: Error code: 400 - {'error': {'message': "The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation: ip:port (request id: 2026020615121670737255090778174)", 'type': 'upstream_error', 'param': 'prompt', 'code': 'content_filter'}}
+  [Rank 0] All 2 samples done, got 1 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 1, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=1
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=1, pos=1, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.30000001192092896]
+
+[Step 94] Task 1/1: 10826008
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 126.6s, 40 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 33.3s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.0
+  [Rank 0] Phase 2 done. local_rewards=[0.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 1, 0, 0, 0, 1, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=3
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.083, pos=1, neg=2, total=3
+  [✗] Sample 1: reward=0.000, adv=-0.083, termination=user_stop, messages=24
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=5, advantages=[-0.0833333358168602]
+    [Rank 0] Traj 0: VALID - loss=-12.0000, assistant_msgs=9, log_prob=-138.00
+  [Rank 0] Loss computed: -12.0000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 94 Summary] loss=-12.0000, avg_reward=0.083
+
+[Step 95] Task 1/1: 10826061
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 165.5s, 38 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 232.5s, 36 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 96] Task 1/1: 10826017
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 67.5s, 51 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 120.7s, 52 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 0.3125
+  [Rank 0] Phase 2 done. local_rewards=[0.3125]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 0, 0, 0, 0, 0, 0, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=2, neg=0
+  [✗] Sample 1: reward=0.312, termination=max_steps, messages=51
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.3125, 0.25]
+
+[Step 97] Task 1/1: 10826129
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 124.5s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 108.6s, 20 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 2, 0, 0, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=2, pos=2, neg=0
+  ⏭ Skipping task update: all positive (no contrast)
+    All rewards across ranks: [0.2666666805744171, 0.6000000238418579]
+
+[Step 98] Task 1/1: 10826057
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 119.9s, 20 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 209.6s, 24 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 99] Task 1/1: 10826274
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 242.5s, 40 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 89.4s, 18 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 1, 0, 0, 1, 0, 0, 0]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=1)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=2
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.233, pos=1, neg=1, total=2
+  [Rank 0] Computing GRPO loss for 0 trajectories, local_forwards=0, synced_forwards=5, advantages=[]
+    [Rank 0] Padding 5 dummy forwards (actual=0, required=5)
+  [Rank 0] Loss computed: -0.0000, num_valid=0
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 99 Summary] loss=0.0000, avg_reward=0.233
+
+[Evaluation after Task 2] Testing all trained domains (0~2)...
+
+[Eval] Testing airline...
+
+[Eval] Starting distributed pass@k evaluation on airline
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 141
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 32.8s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(51.9s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 2/20: 209
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 24.2s, 10 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(65.9s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: 170
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 30.0s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(76.0s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 4/20: 2
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 48.4s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(80.1s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 5/20: 291
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 31.6s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(81.9s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 6/20: 167
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 61.6s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(62.4s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 7/20: 285
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 30.2s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(39.6s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 8/20: 156
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 30.0s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(34.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 77
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 78.3s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(160.3s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 10/20: 180
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 51.4s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(81.7s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 11/20: 139
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 50.5s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(60.4s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 12/20: 213
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 32.7s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(38.8s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 13/20: 112
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 67.3s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(74.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 14/20: 40
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 15.9s, 12 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(62.0s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 15/20: 72
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 47.1s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(88.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 16/20: 189
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 30.7s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(46.8s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 17/20: 125
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 37.9s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(54.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 18/20: 288
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 53.8s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(74.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 19/20: 178
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 64.5s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(83.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 20/20: 294
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 72.4s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(84.5s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for airline:
+  pass@1: 0.640 ± 0.344
+  pass@2: 0.500 ± 0.389
+  pass@3: 0.410 ± 0.416
+  pass@4: 0.350 ± 0.433
+  pass@5: 0.300 ± 0.458
+
+[Eval] Testing retail...
+
+[Eval] Starting distributed pass@k evaluation on retail
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 119
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 22.8s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(37.1s) -> success=1/5, @1=0.20, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 2/20: 293
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 28.5s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(33.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: 42
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 48.8s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(80.9s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 4/20: 185
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 28.3s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(33.9s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 5/20: 103
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 26.5s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(68.1s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 6/20: 204
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 25.7s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(34.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 7/20: 173
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 13.1s, 10 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(30.7s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 8/20: 284
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 38.8s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(45.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 86
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 33.6s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(41.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 10/20: 99
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 31.7s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(96.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 11/20: 7
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 55.0s, 38 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(76.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 12/20: 124
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 27.9s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(28.5s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 13/20: 111
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 50.6s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(78.8s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 14/20: 69
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 51.1s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(141.6s) -> success=1/5, @1=0.20, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 15/20: 56
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 73.1s, 44 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(73.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 16/20: 249
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 33.7s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(48.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 17/20: 112
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 79.4s, 48 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(90.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 18/20: 214
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 32.8s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(33.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 19/20: 265
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 30.4s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(30.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 20/20: 152
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 25.0s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(26.2s) -> success=1/5, @1=0.20, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for retail:
+  pass@1: 0.360 ± 0.413
+  pass@2: 0.285 ± 0.422
+  pass@3: 0.260 ± 0.428
+  pass@4: 0.250 ± 0.433
+  pass@5: 0.250 ± 0.433
+
+[Eval] Testing instore...
+
+[Eval] Starting distributed pass@k evaluation on instore
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 10826302
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 143.4s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories

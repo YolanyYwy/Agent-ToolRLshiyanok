@@ -1,0 +1,71 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential1/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'delivery', 'ota']
+[Resume] Loaded previous results from logs/sequential1/phase2_training.json
+[Resume] performance_matrix keys: [0, 1]
+
+[Resume] Starting from task 2 (instore)
+
+[Skip] Task 0 (airline) - already completed
+
+[Skip] Task 1 (retail) - already completed
+
+============================================================
+[Phase 2] Task 2: Training on instore
+============================================================
+Task 2 (instore):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 10826016
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 169.8s, 24 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 302.6s, 30 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  ⚠ Filtered out degenerate trajectory
+  ⚠ Filtered out degenerate trajectory
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 0 trajectories...
+  [Rank 0] Phase 2 done. local_rewards=[]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=0)...
+    [Rank 0] all_gather step 1 done: all_counts=[0, 0, 0, 0, 0, 0, 0, 0]
+  [Rank 0] Phase 3 done. total_rewards=0
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=True)...
+  [DEBUG] Phase 4 done. should_skip=True
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 1] Task 1/1: 10826100
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 129.9s, 52 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================

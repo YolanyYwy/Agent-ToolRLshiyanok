@@ -1,0 +1,1298 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 1] Zero-shot evaluation (before any training)
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+Generalization domain: telecom
+
+[Zero-shot] Testing airline...
+
+[Eval] Starting distributed pass@k evaluation on airline
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 141
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 31.1s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+(57.8s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 2/20: 209
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 51.4s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(52.2s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: 170
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 38.3s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(60.3s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 4/20: 2
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 38.2s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(90.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 5/20: 291
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 31.6s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(53.7s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 6/20: 167
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 34.2s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(57.0s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 7/20: 285
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 29.3s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(38.3s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 8/20: 156
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 27.1s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(30.7s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 77
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 85.8s, 36 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(86.6s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 10/20: 180
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 56.7s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(125.2s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 11/20: 139
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 36.2s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(40.5s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 12/20: 213
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 24.4s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(39.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 13/20: 112
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 102.9s, 44 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(104.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 14/20: 40
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 50.5s, 40 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(51.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 15/20: 72
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 38.0s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(97.9s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 16/20: 189
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 37.9s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(49.5s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 17/20: 125
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 25.2s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(44.5s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 18/20: 288
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 72.2s, 34 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(76.2s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 19/20: 178
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 58.4s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(114.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 20/20: 294
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 44.5s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(177.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+
+[Eval] Results for airline:
+  pass@1: 0.620 ± 0.368
+  pass@2: 0.495 ± 0.406
+  pass@3: 0.415 ± 0.443
+  pass@4: 0.370 ± 0.466
+  pass@5: 0.350 ± 0.477
+
+=== Generalization (zero_shot_airline) ===
+  reward_mean: 0.6200
+  reward_std: 0.4854
+  tool_accuracy: 0.1777
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.6200
+  pass_at_1_std: 0.3682
+  pass_at_2_mean: 0.4950
+  pass_at_2_std: 0.4056
+  pass_at_3_mean: 0.4150
+  pass_at_3_std: 0.4430
+  pass_at_4_mean: 0.3700
+  pass_at_4_std: 0.4659
+  pass_at_5_mean: 0.3500
+  pass_at_5_std: 0.4770
+  pass_at_k_mean: 0.3700
+  pass_at_k_std: 0.4659
+  k: 4.0000
+
+
+[Zero-shot] Testing retail...
+
+[Eval] Starting distributed pass@k evaluation on retail
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 119
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.0s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(29.2s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 2/20: 293
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 23.7s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(42.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: 42
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 55.1s, 38 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(95.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 4/20: 185
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 23.6s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(35.4s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 5/20: 103
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 69.7s, 52 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(113.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 6/20: 204
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 34.1s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(46.7s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 7/20: 173
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 25.0s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(35.5s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 8/20: 284
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 18.9s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(38.0s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 86
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 40.2s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(95.8s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 10/20: 99
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 29.3s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(130.0s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 11/20: 7
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 44.9s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(69.2s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 12/20: 124
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 26.1s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(33.8s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 13/20: 111
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 24.7s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(60.4s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 14/20: 69
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 32.4s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(68.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 15/20: 56
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 69.0s, 46 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(69.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 16/20: 249
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 32.3s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(41.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 17/20: 112
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 47.2s, 34 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(69.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 18/20: 214
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 40.7s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(64.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 19/20: 265
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 28.2s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(30.8s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 20/20: 152
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 29.5s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(30.0s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+
+[Eval] Results for retail:
+  pass@1: 0.370 ± 0.406
+  pass@2: 0.285 ± 0.389
+  pass@3: 0.235 ± 0.393
+  pass@4: 0.210 ± 0.397
+  pass@5: 0.200 ± 0.400
+
+=== Generalization (zero_shot_retail) ===
+  reward_mean: 0.3700
+  reward_std: 0.4828
+  tool_accuracy: 0.1865
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.3700
+  pass_at_1_std: 0.4063
+  pass_at_2_mean: 0.2850
+  pass_at_2_std: 0.3889
+  pass_at_3_mean: 0.2350
+  pass_at_3_std: 0.3928
+  pass_at_4_mean: 0.2100
+  pass_at_4_std: 0.3974
+  pass_at_5_mean: 0.2000
+  pass_at_5_std: 0.4000
+  pass_at_k_mean: 0.2100
+  pass_at_k_std: 0.3974
+  k: 4.0000
+
+
+[Zero-shot] Testing instore...
+
+[Eval] Starting distributed pass@k evaluation on instore
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 10826302
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 124.5s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(265.2s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 2/20: 10826189
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 137.0s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(280.6s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 3/20: 10826234
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 199.0s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(199.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 4/20: 10826331
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 162.1s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(341.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 5/20: 10826120
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 132.5s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(264.0s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 6/20: 10826077
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 226.4s, 30 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(346.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 7/20: 10826038
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 110.4s, 18 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(274.6s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 8/20: 10826018
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 82.3s, 40 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(194.6s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 9/20: 10826039
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 203.0s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(241.9s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 10/20: 10826020
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 150.1s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(209.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 11/20: 10826220
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 83.8s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(83.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 12/20: 10826236
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 107.8s, 30 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(231.7s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 13/20: 10826131
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 188.7s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(257.2s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 14/20: 10826102
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 91.8s, 44 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(225.2s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 15/20: 10826283
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 184.7s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(858.0s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 16/20: 10826345
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 99.2s, 38 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(256.9s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 17/20: 10826051
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 119.2s, 34 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(216.0s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 18/20: 10826257
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 95.0s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(292.2s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 19/20: 10826134
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 80.9s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(142.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 20/20: 10826042
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 100.9s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(229.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+
+[Eval] Results for instore:
+  pass@1: 0.950 ± 0.107
+  pass@2: 0.905 ± 0.199
+  pass@3: 0.865 ± 0.276
+  pass@4: 0.830 ± 0.342
+  pass@5: 0.800 ± 0.400
+
+=== Generalization (zero_shot_instore) ===
+  reward_mean: 0.9500
+  reward_std: 0.2179
+  tool_accuracy: 0.0000
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.9500
+  pass_at_1_std: 0.1072
+  pass_at_2_mean: 0.9050
+  pass_at_2_std: 0.1987
+  pass_at_3_mean: 0.8650
+  pass_at_3_std: 0.2762
+  pass_at_4_mean: 0.8300
+  pass_at_4_std: 0.3422
+  pass_at_5_mean: 0.8000
+  pass_at_5_std: 0.4000
+  pass_at_k_mean: 0.8300
+  pass_at_k_std: 0.3422
+  k: 4.0000
+
+
+[Zero-shot] Testing ota...
+
+[Eval] Starting distributed pass@k evaluation on ota
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: D0811001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 89.3s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(99.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 2/20: D0811009
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 98.2s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(152.3s) -> success=1/5, @1=0.20, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: D0812003
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 52.8s, 36 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(63.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 4/20: D0807009
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 44.3s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(74.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 5/20: 70805002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 60.1s, 44 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(92.4s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 6/20: D0812006
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 76.5s, 52 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(76.6s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 7/20: D0808006
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 94.9s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(104.1s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 8/20: D0807003
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 60.5s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(104.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 70807007
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 52.6s, 36 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(92.0s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 10/20: D0807006
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 77.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(83.0s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 11/20: D0808011
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 72.8s, 42 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(93.6s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 12/20: 70812007
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 66.7s, 46 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(82.0s) -> success=3/4, @1=0.75, @2=0.50, @3=0.25, @4=0.00
+[Eval] Task 13/20: D0812007
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 96.5s, 52 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(96.6s) -> success=1/5, @1=0.20, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 14/20: 70811004
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 77.9s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(81.9s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 15/20: D0811011
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 47.5s, 30 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(85.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 16/20: D0808012
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 56.8s, 38 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(89.0s) -> success=2/5, @1=0.40, @2=0.10, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 17/20: A0812008
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 57.4s, 40 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(69.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 18/20: D0808009
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 47.8s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(90.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 19/20: 70804001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 57.2s, 38 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(85.2s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 20/20: D0811006
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 73.1s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(82.8s) -> success=1/5, @1=0.20, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+
+[Eval] Results for ota:
+  pass@1: 0.628 ± 0.317
+  pass@2: 0.460 ± 0.395
+  pass@3: 0.373 ± 0.427
+  pass@4: 0.320 ± 0.449
+  pass@5: 0.316 ± 0.465
+
+=== Generalization (zero_shot_ota) ===
+  reward_mean: 0.6263
+  reward_std: 0.4838
+  tool_accuracy: 0.0000
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.6275
+  pass_at_1_std: 0.3168
+  pass_at_2_mean: 0.4600
+  pass_at_2_std: 0.3955
+  pass_at_3_mean: 0.3725
+  pass_at_3_std: 0.4270
+  pass_at_4_mean: 0.3200
+  pass_at_4_std: 0.4490
+  pass_at_5_mean: 0.3158
+  pass_at_5_std: 0.4648
+  pass_at_k_mean: 0.3200
+  pass_at_k_std: 0.4490
+  k: 4.0000
+
+
+[Zero-shot] Testing delivery...
+
+[Eval] Starting distributed pass@k evaluation on delivery
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: D0721003
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 98.9s, 32 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(113.9s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 2/20: 40721003
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 51.1s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(88.0s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 3/20: 40721001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 24.7s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(91.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 4/20: H0721004
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 39.7s, 30 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(47.9s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 5/20: J0721001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 23.5s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(75.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 6/20: 10721001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 90.2s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(169.1s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 7/20: C0715001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 242.1s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(273.1s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 8/20: G0716001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 56.6s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(77.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 9/20: 20715003
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 115.3s, 30 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(151.5s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 10/20: E0717002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 93.1s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(113.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 11/20: H0721002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 21.1s, 14 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(40.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 12/20: 30711002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 35.0s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(74.2s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+[Eval] Task 13/20: 30711006
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 184.6s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(184.6s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 14/20: 40721002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 45.1s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(72.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 15/20: 50714001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 260.4s, 46 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(260.4s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 16/20: 80714001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 85.0s, 28 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(85.0s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 17/20: J0716002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 84.1s, 26 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(131.2s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 18/20: 10716001
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 73.2s, 36 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(93.3s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 19/20: 30711003
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 51.4s, 22 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(138.8s) -> success=5/5, @1=1.00, @2=1.00, @3=1.00, @4=1.00, @5=1.00
+[Eval] Task 20/20: H0716002
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 63.3s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(84.5s) -> success=4/5, @1=0.80, @2=0.60, @3=0.40, @4=0.20, @5=0.00
+
+[Eval] Results for delivery:
+  pass@1: 0.930 ± 0.222
+  pass@2: 0.910 ± 0.241
+  pass@3: 0.890 ± 0.272
+  pass@4: 0.870 ± 0.312
+  pass@5: 0.850 ± 0.357
+
+=== Generalization (zero_shot_delivery) ===
+  reward_mean: 0.9300
+  reward_std: 0.2551
+  tool_accuracy: 0.0000
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.9300
+  pass_at_1_std: 0.2216
+  pass_at_2_mean: 0.9100
+  pass_at_2_std: 0.2406
+  pass_at_3_mean: 0.8900
+  pass_at_3_std: 0.2718
+  pass_at_4_mean: 0.8700
+  pass_at_4_std: 0.3116
+  pass_at_5_mean: 0.8500
+  pass_at_5_std: 0.3571
+  pass_at_k_mean: 0.8700
+  pass_at_k_std: 0.3116
+  k: 4.0000
+
+
+[Zero-shot] Testing telecom (generalization domain)...
+
+[Eval] Starting distributed pass@k evaluation on telecom
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: [mobile_data_issue]bad_network_preference|bad_vpn|data_mode_off|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 168.4s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(242.2s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 2/20: [mms_issue]airplane_mode_on|break_app_sms_permission|user_abroad_roaming_disabled_on[PERSONA:None]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 155.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(155.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 3/20: [mms_issue]airplane_mode_on|break_apn_mms_setting|data_mode_off|unseat_sim_card[PERSONA:None]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 91.4s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(137.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 4/20: [mms_issue]bad_wifi_calling|break_app_both_permissions|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 109.9s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(176.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 5/20: [mobile_data_issue]airplane_mode_on|bad_network_preference|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 105.2s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(235.7s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 6/20: [mms_issue]break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 119.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(179.4s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 7/20: [mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 106.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(179.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 8/20: [mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 156.6s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(179.4s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 9/20: [mms_issue]break_apn_mms_setting|break_app_both_permissions|data_mode_off|unseat_sim_card[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 113.3s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(165.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 10/20: [mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 89.0s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(170.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 11/20: [mobile_data_issue]airplane_mode_on|data_mode_off|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 91.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(145.8s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 12/20: [mms_issue]bad_network_preference|break_apn_mms_setting|data_mode_off|unseat_sim_card[PERSONA:None]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 86.4s, 40 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(165.9s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 13/20: [mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 105.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(122.8s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 14/20: [mms_issue]bad_wifi_calling|break_app_both_permissions|data_mode_off[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 167.2s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(184.2s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 15/20: [mms_issue]bad_wifi_calling|break_apn_mms_setting|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:None]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 135.6s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(173.0s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 16/20: [mms_issue]bad_network_preference|break_app_storage_permission|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 98.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(145.6s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 17/20: [mms_issue]bad_wifi_calling|break_apn_mms_setting|unseat_sim_card[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 112.0s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(170.0s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 18/20: [mms_issue]break_app_both_permissions|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 125.2s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(202.8s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 19/20: [mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 144.5s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(144.5s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 20/20: [mobile_data_issue]bad_network_preference|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:Hard]
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 133.1s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(821.9s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+
+[Eval] Results for telecom:
+  pass@1: 0.000 ± 0.000
+  pass@2: 0.000 ± 0.000
+  pass@3: 0.000 ± 0.000
+  pass@4: 0.000 ± 0.000
+  pass@5: 0.000 ± 0.000
+
+=== Generalization (zero_shot_telecom) ===
+  reward_mean: 0.0000
+  reward_std: 0.0000
+  tool_accuracy: 0.0000
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.0000
+  pass_at_1_std: 0.0000
+  pass_at_2_mean: 0.0000
+  pass_at_2_std: 0.0000
+  pass_at_3_mean: 0.0000
+  pass_at_3_std: 0.0000
+  pass_at_4_mean: 0.0000
+  pass_at_4_std: 0.0000
+  pass_at_5_mean: 0.0000
+  pass_at_5_std: 0.0000
+  pass_at_k_mean: 0.0000
+  pass_at_k_std: 0.0000
+  k: 4.0000
+
+
+[Phase 1 Summary]
+  airline: pass@1=0.620
+  retail: pass@1=0.370
+  instore: pass@1=0.950
+  ota: pass@1=0.628
+  delivery: pass@1=0.930
+  telecom: pass@1=0.000
+
+Results saved to: logs/sequential/phase1_zero_shot.json
+Saved metrics to logs/sequential/metrics.json

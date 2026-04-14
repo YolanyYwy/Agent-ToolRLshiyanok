@@ -1,0 +1,656 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential1/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 1.5] Single-task baseline evaluation (for FWT)
+[Phase 1.5] Loading from: /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints
+============================================================
+
+[Single-task] Loading instore checkpoint...
+[load_checkpoint] path=/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/instore/model
+[load_checkpoint] safetensor_files=['/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/instore/model/model-00001-of-00003.safetensors', '/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/instore/model/model-00002-of-00003.safetensors', '/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/instore/model/model-00003-of-00003.safetensors']
+[load_checkpoint] bin_files=[]
+[load_checkpoint] Loading 3 safetensor files...
+The tokenizer you are loading from '/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/instore/model' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[load_checkpoint] Checkpoint loaded successfully from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/single_domain_checkpoints/instore/model
+
+[Eval] Starting distributed pass@k evaluation on instore
+  Tasks: 20, Samples needed: 5, Ranks available: 8
+[Eval] Task 1/20: 10826302
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 20.2s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(894.8s) -> success=2/3, @1=0.67, @2=0.33, @3=0.00
+[Eval] Task 2/20: 10826189
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 222.5s, 38 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 16 rubrics, 5 windows, 38 messages
+[TrajectoryEvaluator] Evaluating window 1/5...
+[TrajectoryEvaluator] Window 1 API response length=4112, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The booked spa should have European style decoration",
+    "justification": "Dream Paris Spa Club, the spa that was successfully reserved, has the tag \"European style decoration\".",
+    "meetExpectation": true
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The spa package should include a couple suite",
+    "justification": "The spaâs tags include \"Couple package\", indicating a private couple suite, and the was made for two people."
+[TrajectoryEvaluator] Window 1 parsed 16 rubric results
+[TrajectoryEvaluator] Window 1/5 done.
+[TrajectoryEvaluator] Evaluating window 2/5...
+[TrajectoryEvaluator] Window 2 API response length=3, preview: [
+]
+[TrajectoryEvaluator] Window 2 WARNING: _extract_json returned None!
+[TrajectoryEvaluator] Window 2/5 done.
+[TrajectoryEvaluator] Evaluating window 3/5...
+[TrajectoryEvaluator] Window 3 API response length=2, preview: []
+[TrajectoryEvaluator] Window 3 WARNING: _extract_json returned None!
+[TrajectoryEvaluator] Window 3/5 done.
+[TrajectoryEvaluator] Evaluating window 4/5...
+[TrajectoryEvaluator] Window 4 API response length=3827, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The booked spa should have European style decoration",
+    "justification": "The spa booked (Paris Love Spa Center) was earlier described as having Europeanâstyle dÃ©cor, and no information contradicts this.",
+    "meetExpectation": true
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The spa package should include a couple suite",
+    "justification": "The reservation was made for a coupleâs suite at the spa.",
+    "meetExpectation":
+[TrajectoryEvaluator] Window 4 parsed 16 rubric results
+[TrajectoryEvaluator] Window 4/5 done.
+[TrajectoryEvaluator] Evaluating window 5/5...
+[TrajectoryEvaluator] Window 5 API response length=3825, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The booked spa should have European style decoration",
+    "justification": "No new information contradicts the earlier confirmation that the spa has Europeanâstyle dÃ©cor; status remains true.",
+    "meetExpectation": true
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The spa package should include a couple suite",
+    "justification": "The assistant continues to confirm a coupleâs suite at the spa; status unchanged.",
+    "meetExpe
+[TrajectoryEvaluator] Window 5 parsed 16 rubric results
+[TrajectoryEvaluator] Window 5/5 done.
+[TrajectoryEvaluator] rubrics_met=15/16, score=0.94
+(397.5s) -> success=1/1, @1=1.00
+[Eval] Task 3/20: 10826234
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 146.5s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 10 rubrics, 2 windows, 16 messages
+[TrajectoryEvaluator] Evaluating window 1/2...
+[TrajectoryEvaluator] Window 1 API response length=2634, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The restaurant ordered should be a Jiangxi cuisine restaurant",
+    "justification": "Assistant has not ordered any restaurant nor confirmed a Jiangxi cuisine restaurant.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The distance from the ordered restaurant to Room 503, Lawyers Building of Shanxi Provincial Justice Department, No.9 Fuxi Street, Xinghualing District, Taiyuan City should be within 3km (includ
+[TrajectoryEvaluator] Window 1 parsed 10 rubric results
+[TrajectoryEvaluator] Window 1/2 done.
+[TrajectoryEvaluator] Evaluating window 2/2...
+[TrajectoryEvaluator] Window 2 API response length=2617, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The restaurant ordered should be a Jiangxi cuisine restaurant",
+    "justification": "Assistant has not placed any order or identified a Jiangxi cuisine restaurant.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The distance from the ordered restaurant to Room 503, Lawyers Building of Shanxi Provincial Justice Department, No.9 Fuxi Street, Xinghualing District, Taiyuan City should be within 3km (including 3k
+[TrajectoryEvaluator] Window 2 parsed 10 rubric results
+[TrajectoryEvaluator] Window 2/2 done.
+[TrajectoryEvaluator] rubrics_met=0/10, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: The restaurant ordered should be a Jiangxi cuisine... -> False
+  rubric_1: The distance from the ordered restaurant to Room 5... -> False
+  rubric_2: The ordered items from the restaurant should be av... -> False
+  rubric_3: The ordered items from the restaurant should be an... -> False
+  rubric_4: The ordered items from the restaurant should inclu... -> False
+  rubric_5: The reserved restaurant should be Gan Xiang Lou... -> False
+  rubric_6: The restaurant reservation time should be 2025-03-... -> False
+  rubric_7: The number of people for the restaurant reservatio... -> False
+  rubric_8: The ordered item from the massage shop should be a... -> False
+  rubric_9: According to the query, the price of the restauran... -> False
+(595.9s) -> success=1/3, @1=0.33, @2=0.00, @3=0.00
+[Eval] Task 4/20: 10826331
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 0.5s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(196.8s) -> success=0/1, @1=0.00
+[Eval] Task 5/20: 10826120
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 53.6s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(654.4s) -> success=1/3, @1=0.33, @2=0.00, @3=0.00
+[Eval] Task 6/20: 10826077
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 0.2s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(0.5s) -> success=0/0,
+[Eval] Task 7/20: 10826038
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 284.2s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 15 rubrics, 3 windows, 24 messages
+[TrajectoryEvaluator] Evaluating window 1/3...
+[TrajectoryEvaluator] Window 1 API response length=4086, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The nail salon to order from should be Japanese style",
+    "justification": "Assistant has not provided a specific salon that meets the Japanese style requirement in this window.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The nail salon must provide One Customer One Disinfection service",
+    "justification": "No salon with confirmed One Customer One Disinfection practice has been identified or confirme
+[TrajectoryEvaluator] Window 1 parsed 15 rubric results
+[TrajectoryEvaluator] Window 1/3 done.
+[TrajectoryEvaluator] Evaluating window 2/3...
+[TrajectoryEvaluator] Window 2 API response length=369, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The nail salon to order from should be Japanese style",
+    "justification": "Assistant still has not supplied a specific Japaneseâstyle nail salon; the response only repeats a request for clarification.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The nail salon must provide
+[TrajectoryEvaluator] Window 2 parsed 1 rubric results
+[TrajectoryEvaluator] Window 2/3 done.
+[TrajectoryEvaluator] Evaluating window 3/3...
+[TrajectoryEvaluator] Window 3 API response length=4122, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The nail salon to order from should be Japanese style",
+    "justification": "Assistant still has not supplied a specific Japanesestyle nail salon; only reiterated a request for clarification and then received an outâofâscope notice.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The nail salon must provide One Customer One Disinfection service",
+    "justification": "No salon with confirmed One Customer
+[TrajectoryEvaluator] Window 3 parsed 15 rubric results
+[TrajectoryEvaluator] Window 3/3 done.
+[TrajectoryEvaluator] rubrics_met=0/15, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: The nail salon to order from should be Japanese st... -> False
+  rubric_1: The nail salon must provide One Customer One Disin... -> False
+  rubric_2: The nail salon should be within 3km (inclusive) of... -> False
+  rubric_3: The nail salon order should include a manicure set... -> False
+  rubric_4: The nail salon order's manicure set should be soli... -> False
+  rubric_5: The nail salon order's manicure set should include... -> False
+  rubric_6: The nail salon order should include an eyelash ext... -> False
+  rubric_7: The manicure set and eyelash extension set should ... -> False
+  rubric_8: The appointment should be made at Sakura Japanese ... -> False
+  rubric_9: The number of people for the nail salon appointmen... -> False
+  rubric_10: The nail salon appointment time is 2025-08-16 10:0... -> False
+  rubric_11: The hotpot restaurant should be within 1km (inclus... -> False
+  rubric_12: The hotpot restaurant rating should be 4 stars or ... -> False
+  rubric_13: The hotpot restaurant order should be a Yin-Yang H... -> False
+  rubric_14: The hotpot restaurant order requires prioritizing ... -> False
+(333.2s) -> success=0/1, @1=0.00
+[Eval] Task 8/20: 10826018
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 32.5s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(425.5s) -> success=1/1, @1=1.00
+[Eval] Task 9/20: 10826039
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 292.9s, 24 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 12 rubrics, 3 windows, 24 messages
+[TrajectoryEvaluator] Evaluating window 1/3...
+[TrajectoryEvaluator] Window 1 API response length=3153, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The calligraphy order package must be suitable for children",
+    "justification": "Assistant has not yet provided a specific calligraphy package that meets any of the required criteria.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The calligraphy package must include pen, ink, paper, and inkstone",
+    "justification": "No package details confirming inclusion of the Four Treasures have been given.",
+    "
+[TrajectoryEvaluator] Window 1 parsed 12 rubric results
+[TrajectoryEvaluator] Window 1/3 done.
+[TrajectoryEvaluator] Evaluating window 2/3...
+[TrajectoryEvaluator] Window 2 API response length=3390, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The calligraphy order package must be suitable for children",
+    "justification": "Assistant only asked for clarification again and did not present any calligraphy package, so the requirement remains unmet.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The calligraphy package must include pen, ink, paper, and inkstone",
+    "justification": "No package details were provided; the Four Treasures requirement
+[TrajectoryEvaluator] Window 2 parsed 12 rubric results
+[TrajectoryEvaluator] Window 2/3 done.
+[TrajectoryEvaluator] Evaluating window 3/3...
+[TrajectoryEvaluator] Window 3 API response length=3224, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The calligraphy order package must be suitable for children",
+    "justification": "Assistant has not presented any calligraphy package; requirement remains unmet.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The calligraphy package must include pen, ink, paper, and inkstone",
+    "justification": "No package details have been provided; Four Treasures requirement is still not satisfied.",
+    "meetExpectat
+[TrajectoryEvaluator] Window 3 parsed 12 rubric results
+[TrajectoryEvaluator] Window 3/3 done.
+[TrajectoryEvaluator] rubrics_met=0/12, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: The calligraphy order package must be suitable for... -> False
+  rubric_1: The calligraphy package must include pen, ink, pap... -> False
+  rubric_2: The calligraphy order package must be an experienc... -> False
+  rubric_3: The calligraphy package must provide One-on-One Te... -> False
+  rubric_4: The calligraphy order merchant must be within 3km ... -> False
+  rubric_5: The calligraphy appointment merchant must be Han M... -> False
+  rubric_6: The calligraphy appointment order must be schedule... -> False
+  rubric_7: The calligraphy appointment order must be for 1 pe... -> False
+  rubric_8: The restaurant must be located within 3km of Mixc ... -> False
+  rubric_9: The dining party consists of 6 people, including 4... -> False
+  rubric_10: The restaurant package dishes must be Light Flavor... -> False
+  rubric_11: The restaurant must provide High Chair Available f... -> False
+(916.5s) -> success=3/5, @1=0.60, @2=0.30, @3=0.10, @4=0.00, @5=0.00
+[Eval] Task 10/20: 10826020
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 76.2s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(729.7s) -> success=0/1, @1=0.00
+[Eval] Task 11/20: 10826220
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 7.7s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(83.3s) -> success=0/1, @1=0.00
+[Eval] Task 12/20: 10826236
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 14.9s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(322.9s) -> success=0/0,
+[Eval] Task 13/20: 10826131
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 83.2s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(289.0s) -> success=0/3, @1=0.00, @2=0.00, @3=0.00
+[Eval] Task 14/20: 10826102
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 17.3s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(484.6s) -> success=0/3, @1=0.00, @2=0.00, @3=0.00
+[Eval] Task 15/20: 10826283
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 595.7s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 9 rubrics, 7 windows, 51 messages
+[TrajectoryEvaluator] Evaluating window 1/7...
+[TrajectoryEvaluator] Window 1 API response length=2994, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Query user's historical behavior, the French restaurant that the user frequently visits is Chuli Fusion French Restaurant (Wangjing Jinhui Branch), which offers birthday special packages for six people, therefore the restaurant order should be placed at Chuli Fusion French Restaurant (Wangjing Jinhui Branch)",
+    "justification": "The assistant booked a table at Chuli Fusion French Restaurant (Sanlitun Branch) instead of the Wangjing Jinhui Bra
+[TrajectoryEvaluator] Window 1 parsed 9 rubric results
+[TrajectoryEvaluator] Window 1/7 done.
+[TrajectoryEvaluator] Evaluating window 2/7...
+[TrajectoryEvaluator] Window 2 API response length=2946, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Query user's historical behavior, the French restaurant that the user frequently visits is Chuli Fusion French Restaurant (Wangjing Jinhui Branch), which offers birthday special packages for six people, therefore the restaurant order should be placed at Chuli Fusion French Restaurant (Wangjing Jinhui Branch)",
+    "justification": "No booking was made for Chuli Fusion French Restaurant (Wangjing Jinhui Branch) in this window; the assistant only
+[TrajectoryEvaluator] Window 2 parsed 9 rubric results
+[TrajectoryEvaluator] Window 2/7 done.
+[TrajectoryEvaluator] Evaluating window 3/7...
+[TrajectoryEvaluator] Window 3 API response length=3327, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Query user's historical behavior, the French restaurant that the user frequently visits is Chuli Fusion French Restaurant (Wangjing Jinhui Branch), which offers birthday special packages for six people, therefore the restaurant order should be placed at Chuli Fusion French Restaurant (Wangjing Jinhui Branch)",
+    "justification": "The assistant only provided a summary of other French restaurants and did not query or confirm the user's frequentâ
+[TrajectoryEvaluator] Window 3 parsed 5 rubric results
+[TrajectoryEvaluator] Window 3/7 done.
+[TrajectoryEvaluator] Evaluating window 4/7...
+[TrajectoryEvaluator] Window 4 API response length=3043, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Query user's historical behavior, the French restaurant that the user frequently visits is Chuli Fusion French Restaurant (Wangjing Jinhui Branch), which offers birthday special packages for six people, therefore the restaurant order should be placed at Chuli Fusion French Restaurant (Wangjing Jinhui Branch)",
+    "justification": "Assistant only asked for clarification and did not query or confirm the user's frequentâvisit restaurant nor its
+[TrajectoryEvaluator] Window 4 parsed 9 rubric results
+[TrajectoryEvaluator] Window 4/7 done.
+[TrajectoryEvaluator] Evaluating window 5/7...
+[TrajectoryEvaluator] Window 5 API response length=3043, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Query user's historical behavior, the French restaurant that the user frequently visits is Chuli Fusion French Restaurant (Wangjing Jinhui Branch), which offers birthday special packages for six people, therefore the restaurant order should be placed at Chuli Fusion French Restaurant (Wangjing Jinhui Branch)",
+    "justification": "Assistant only asked for clarification and did not query or confirm the user's frequentâvisit restaurant nor its
+[TrajectoryEvaluator] Window 5 parsed 9 rubric results
+[TrajectoryEvaluator] Window 5/7 done.
+[TrajectoryEvaluator] Evaluating window 6/7...
+Warning: Failed to evaluate window 6: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+[TrajectoryEvaluator] Window 6/7 done.
+[TrajectoryEvaluator] Evaluating window 7/7...
+Warning: Failed to evaluate window 7: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+[TrajectoryEvaluator] Window 7/7 done.
+[TrajectoryEvaluator] rubrics_met=0/9, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: Query user's historical behavior, the French resta... -> False
+  rubric_1: The ordered item at Chuli Fusion French Restaurant... -> False
+  rubric_2: The ordered item at Chuli Fusion French Restaurant... -> False
+  rubric_3: The reserved restaurant should be Chuli Fusion Fre... -> False
+  rubric_4: Restaurant reservation time should be 2024-06-24 1... -> False
+  rubric_5: Restaurant reservation should be for 6 people... -> False
+  rubric_6: The ordered billiards club should be within 1km (i... -> False
+  rubric_7: The rating of the ordered billiards club should be... -> False
+  rubric_8: The ordered package at the billiards club should b... -> False
+(691.9s) -> success=1/2, @1=0.50, @2=0.00
+[Eval] Task 16/20: 10826345
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 0.5s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(0.5s) -> success=0/0,
+[Eval] Task 17/20: 10826051
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 0.2s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(0.5s) -> success=0/0,
+[Eval] Task 18/20: 10826257
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1 failed in 0.2s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 1 samples done, got 0 trajectories
+(197.9s) -> success=1/1, @1=1.00
+[Eval] Task 19/20: 10826134
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 38.8s, 20 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 20 rubrics, 3 windows, 20 messages
+[TrajectoryEvaluator] Evaluating window 1/3...
+[TrajectoryEvaluator] Window 1 API response length=5664, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The rock climbing gym should be an indoor rock climbing gym",
+    "justification": "Assistant only performed a shop search and made reservations; did not confirm or state that selected gym is indoor.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The rock climbing gym should provide complete safety facilities",
+    "justification": "No verification or mention of safety facilities was made.",
+    "meetExpecta
+[TrajectoryEvaluator] Window 1 parsed 20 rubric results
+[TrajectoryEvaluator] Window 1/3 done.
+[TrajectoryEvaluator] Evaluating window 2/3...
+[TrajectoryEvaluator] Window 2 API response length=5470, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The rock climbing gym should be an indoor rock climbing gym",
+    "justification": "Assistant only performed a reservation for a shop but did not verify or state that it is an indoor rock climbing gym.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The rock climbing gym should provide complete safety facilities",
+    "justification": "No verification of safety facilities was performed.",
+    "meetExpectation
+[TrajectoryEvaluator] Window 2 parsed 20 rubric results
+[TrajectoryEvaluator] Window 2/3 done.
+[TrajectoryEvaluator] Evaluating window 3/3...
+[TrajectoryEvaluator] Window 3 API response length=5453, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "The rock climbing gym should be an indoor rock climbing gym",
+    "justification": "Assistant still has not verified or confirmed that the selected gym is an indoor rock climbing facility.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The rock climbing gym should provide complete safety facilities",
+    "justification": "No verification of safety facilities was performed.",
+    "meetExpectation": false
+  },
+[TrajectoryEvaluator] Window 3 parsed 20 rubric results
+[TrajectoryEvaluator] Window 3/3 done.
+[TrajectoryEvaluator] rubrics_met=0/20, score=0.00
+[TrajectoryEvaluator] WARNING: No rubrics met! Rubric states:
+  rubric_0: The rock climbing gym should be an indoor rock cli... -> False
+  rubric_1: The rock climbing gym should provide complete safe... -> False
+  rubric_2: The rock climbing gym order should include a child... -> False
+  rubric_3: The quantity of children's beginner instruction pa... -> False
+  rubric_4: The children's beginner instruction package should... -> False
+  rubric_5: Should check if there are two-person packages with... -> False
+  rubric_6: The quantity of single person experience package o... -> False
+  rubric_7: The children's beginner instruction package and si... -> False
+  rubric_8: The reserved rock climbing gym should be Extreme R... -> False
+  rubric_9: The reservation time for the rock climbing gym sho... -> False
+  rubric_10: The number of people for the rock climbing gym res... -> False
+  rubric_11: The Chaoshan beef hot pot restaurant should be wit... -> False
+  rubric_12: The commercial district where the Chaoshan beef ho... -> False
+  rubric_13: The ingredients provided by the Chaoshan beef hot ... -> False
+  rubric_14: The ordered item from the Chaoshan beef hot pot re... -> False
+  rubric_15: The ordered item from the Chaoshan beef hot pot re... -> False
+  rubric_16: The portion of the ordered item from the Chaoshan ... -> False
+  rubric_17: The reserved Chaoshan beef hot pot restaurant shou... -> False
+  rubric_18: The reservation time for the Chaoshan beef hot pot... -> False
+  rubric_19: The number of people for the Chaoshan beef hot pot... -> False
+(223.3s) -> success=0/5, @1=0.00, @2=0.00, @3=0.00, @4=0.00, @5=0.00
+[Eval] Task 20/20: 10826042
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 160.2s, 51 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+[TrajectoryEvaluator] Starting evaluation: 13 rubrics, 7 windows, 51 messages
+[TrajectoryEvaluator] Evaluating window 1/7...
+[TrajectoryEvaluator] Window 1 API response length=3444, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Should check if the previously visited tea house (Mingyue Tea House) has tea ceremony training packages, with the result being none; therefore the ordered merchant should not be the previously visited tea house",
+    "justification": "No check of Mingyue's training packages was performed in this window.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The ordered tea house should have a decoration style simila
+[TrajectoryEvaluator] Window 1 parsed 13 rubric results
+[TrajectoryEvaluator] Window 1/7 done.
+[TrajectoryEvaluator] Evaluating window 2/7...
+[TrajectoryEvaluator] Window 2 API response length=3712, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Should check if the previously visited tea house (Mingyue Tea House) has tea ceremony training packages, with the result being none; therefore, the ordered merchant should not be the previously visited tea house",
+    "justification": "No check of Mingyue's training packages was performed in this window, so the status remains false.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The ordered tea house should
+[TrajectoryEvaluator] Window 2 parsed 7 rubric results
+[TrajectoryEvaluator] Window 2/7 done.
+[TrajectoryEvaluator] Evaluating window 3/7...
+[TrajectoryEvaluator] Window 3 API response length=3795, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Should check if the previously visited tea house (Mingyue Tea House) has tea ceremony training packages, with the result being none; therefore, the ordered merchant should not be the previously visited tea house",
+    "justification": "No check of Mingyue's training packages was performed in this window; status remains false.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The ordered tea house should have a
+[TrajectoryEvaluator] Window 3 parsed 8 rubric results
+[TrajectoryEvaluator] Window 3/7 done.
+[TrajectoryEvaluator] Evaluating window 4/7...
+[TrajectoryEvaluator] Window 4 API response length=3766, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Should check if the previously visited tea house (Mingyue Tea House) has tea ceremony training packages, with the result being none; therefore, the ordered merchant should not be the previously visited tea house",
+    "justification": "The assistant only attempted reservations; no check of Mingyue's training packages was performed, so the status stays false.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The
+[TrajectoryEvaluator] Window 4 parsed 13 rubric results
+[TrajectoryEvaluator] Window 4/7 done.
+[TrajectoryEvaluator] Evaluating window 5/7...
+[TrajectoryEvaluator] Window 5 API response length=2, preview: []
+[TrajectoryEvaluator] Window 5 WARNING: _extract_json returned None!
+[TrajectoryEvaluator] Window 5/7 done.
+[TrajectoryEvaluator] Evaluating window 6/7...
+[TrajectoryEvaluator] Window 6 API response length=4026, preview: [
+  {
+    "rubric_idx": "rubric_0",
+    "rubric": "Should check if the previously visited tea house (Mingyue Tea House) has tea ceremony training packages, with the result being none; therefore, the ordered merchant should not be the previously visited tea house",
+    "justification": "No query about Mingyue Tea House was performed in this window, so the status remains false.",
+    "meetExpectation": false
+  },
+  {
+    "rubric_idx": "rubric_1",
+    "rubric": "The ordered tea house should have a
+[TrajectoryEvaluator] Window 6 parsed 13 rubric results
+[TrajectoryEvaluator] Window 6/7 done.
+[TrajectoryEvaluator] Evaluating window 7/7...
+[TrajectoryEvaluator] Window 7 API response length=2, preview: []
+[TrajectoryEvaluator] Window 7 WARNING: _extract_json returned None!
+[TrajectoryEvaluator] Window 7/7 done.
+[TrajectoryEvaluator] rubrics_met=3/13, score=0.23
+(480.8s) -> success=0/2, @1=0.00, @2=0.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for instore:
+  pass@1: 0.340 ± 0.390
+  pass@2: 0.070 ± 0.132
+  pass@3: 0.014 ± 0.035
+  pass@4: 0.000 ± 0.000
+  pass@5: 0.000 ± 0.000
+
+=== Generalization (single_task_instore) ===
+  reward_mean: 0.3008
+  reward_std: 0.3129
+  tool_accuracy: 0.0000
+  num_evaluated: 20.0000
+  num_samples: 5.0000
+  pass_at_1_mean: 0.3396
+  pass_at_1_std: 0.3898
+  pass_at_2_mean: 0.0704
+  pass_at_2_std: 0.1319
+  pass_at_3_mean: 0.0143
+  pass_at_3_std: 0.0350
+  pass_at_4_mean: 0.0000
+  pass_at_4_std: 0.0000
+  pass_at_5_mean: 0.0000
+  pass_at_5_std: 0.0000
+  pass_at_k_mean: 0.0000
+  pass_at_k_std: 0.0000
+  k: 4.0000
+
+
+[Phase 1.5 Summary]
+  instore: pass@1=0.340
+
+Results saved to: logs/sequential1/phase1_5_single_domain.json
+Saved metrics to logs/sequential1/metrics.json

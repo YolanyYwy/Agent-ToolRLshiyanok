@@ -1,0 +1,114 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'delivery', 'ota']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                          | 0/100 [00:00<?, ]Traceback (most recent call last):
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 886.2s, 18 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2/2 done in 680.3s, 14 messages
+  [Rank 0] All 2 samples done, got 2 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 243, in main
+    trainer.run_phase2_training(
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 1995, in run_phase2_training
+    self.train_task(domain, task_idx)
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 626, in train_task
+    metrics = self.train_step(batch, domain, step)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 917, in train_step
+    self.accelerator.wait_for_everyone()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/accelerator.py", line 2971, in wait_for_everyone
+    wait_for_everyone()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/utils/other.py", line 292, in wait_for_everyone
+    PartialState().wait_for_everyone()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/state.py", line 400, in wait_for_everyone
+    torch.distributed.barrier()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 4888, in barrier
+    work.wait()
+RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/unbound_buffer.cc:129] Timed out waiting 1800000ms for send operation to complete
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 257, in <module>
+    main()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 253, in main
+    trainer.cleanup()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 2339, in cleanup
+    self.accelerator.wait_for_everyone()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/accelerator.py", line 2971, in wait_for_everyone
+    wait_for_everyone()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/utils/other.py", line 292, in wait_for_everyone
+    PartialState().wait_for_everyone()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/state.py", line 400, in wait_for_everyone
+    torch.distributed.barrier()
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 4888, in barrier
+    work.wait()
+RuntimeError: Application timeout caused pair closure
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 243, in main
+[rank0]:     trainer.run_phase2_training(
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 1995, in run_phase2_training
+[rank0]:     self.train_task(domain, task_idx)
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 626, in train_task
+[rank0]:     metrics = self.train_step(batch, domain, step)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 917, in train_step
+[rank0]:     self.accelerator.wait_for_everyone()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/accelerator.py", line 2971, in wait_for_everyone
+[rank0]:     wait_for_everyone()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/utils/other.py", line 292, in wait_for_everyone
+[rank0]:     PartialState().wait_for_everyone()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/state.py", line 400, in wait_for_everyone
+[rank0]:     torch.distributed.barrier()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 4888, in barrier
+[rank0]:     work.wait()
+[rank0]: RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/unbound_buffer.cc:129] Timed out waiting 1800000ms for send operation to complete
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 257, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 253, in main
+[rank0]:     trainer.cleanup()
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 2339, in cleanup
+[rank0]:     self.accelerator.wait_for_everyone()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/accelerator.py", line 2971, in wait_for_everyone
+[rank0]:     wait_for_everyone()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/utils/other.py", line 292, in wait_for_everyone
+[rank0]:     PartialState().wait_for_everyone()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/accelerate/state.py", line 400, in wait_for_everyone
+[rank0]:     torch.distributed.barrier()
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 4888, in barrier
+[rank0]:     work.wait()
+[rank0]: RuntimeError: Application timeout caused pair closure

@@ -1,0 +1,60 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'delivery', 'instore', 'ota']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                          | 0/100 [00:00<?, ]/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  [Rank 0] Sample 1/2 done in 36.5s, 12 messages
+
+============================================================
+  [Sample 2/2] Starting...
+============================================================
+  [Rank 0] Sample 2 failed in 56.8s: 403 Client Error: Forbidden for url: https://cloud.zidongtaichu.com/maas/v1/chat/completions
+  [Rank 0] All 2 samples done, got 1 trajectories
+  [DEBUG] Waiting for all ranks to finish trajectory generation...
+  warnings.warn(  # warn only once
+  [DEBUG] All ranks synchronized.
+  [Rank 0] Phase 2: Computing rewards for 1 trajectories...
+    [Rank 0] Computing reward for trajectory 1/1...
+    [Rank 0] Trajectory 1 reward: 1.0
+  [Rank 0] Phase 2 done. local_rewards=[1.0]
+  [Rank 0] Phase 3: Entering all_gather...
+    [Rank 0] all_gather step 1: gathering counts (local_count=1)...
+    [Rank 0] all_gather step 1 done: all_counts=[1, 2, 2, 0, 1, 1, 2, 1]
+    [Rank 0] all_gather step 2: gathering rewards (max_count=2)...
+    [Rank 0] all_gather step 2 done
+  [Rank 0] Phase 3 done. total_rewards=10
+  [Rank 0] Phase 4: Syncing skip decision (local_should_skip=False)...
+  [DEBUG] Phase 4 done. should_skip=False
+  Global stats: mean=0.500, pos=6, neg=4, total=10
+  [✓] Sample 1: reward=1.000, adv=+0.500, termination=user_stop, messages=12
+  [Rank 0] Computing GRPO loss for 1 trajectories, local_forwards=5, synced_forwards=8, advantages=[0.5]
+    [Rank 0] Traj 0: VALID - loss=74.0000, assistant_msgs=5, log_prob=-148.00
+    [Rank 0] Padding 3 dummy forwards (actual=5, required=8)
+  [Rank 0] Loss computed: 74.0000, num_valid=1
+  [Rank 0] Entering backward...
+  [Rank 0] Backward done.
+
+[Step 0 Summary] loss=74.0000, avg_reward=0.500
+Task 0 (airline):   1%|▏            | 1/100 [03:13<5:19:59, , loss=-9.0781, reward=0.500, kl=0.0000]
+
+[Step 1] Task 1/1: 250
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================

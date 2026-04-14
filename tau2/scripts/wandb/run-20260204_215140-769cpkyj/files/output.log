@@ -1,0 +1,177 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['instore', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on instore
+============================================================
+Task 0 (instore):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 10826016
+[User] Received from agent: Hi! How can I help you today?...
+[User] Calling API (gpt-4.1)...
+[User] API response in 5.08s: Hi, I’m looking for some recommendations near my office. I want to get a hair care package that includes a scalp massage and a protein correction, since my hair is a bit dry. Also, I’d like to book a ...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Hi, I’m looking for some recommendations near my office. I want to get a hair care package that includes a scalp massage and a protein correction, since my hair is a bit dry. Also, I’d like to book a ...
+[Rank 0][Agent] Starting generation, prompt_len=8928, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 2037
+[Rank 0][Agent] Generation done in 1.56s, output_tokens=45
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["hair care", "scalp massage", "protein correction", "yoga class", "private advanced yoga class"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['hair care', 'scalp massage', 'protein correction', 'yoga class', 'private advanced yoga class']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Hi, I’m looking for some recommendations near my office. I want to get a hair care package that includes a scalp massage and a protein correction, since my hair is a bit dry. Also, I’d like to book a ...
+[Rank 0][Agent] Starting generation, prompt_len=50091, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 16076
+[Rank 0][Agent] Generation done in 11.39s, output_tokens=439
+[Agent] Response: Based on your requirements, I have found several shops that match your criteria. Let me review the results and provide you with suitable options for both the hair care package and the private advanced yoga class.
+
+### Hair Care Salon Options (within 1 km of your office):
+1. **Yunzi Hair Care Salon**
+[User] Received from agent: Based on your requirements, I have found several shops that match your criteria. Let me review the results and provide you with suitable options for both the hair care package and the private advanced...
+[User] Calling API (gpt-4.1)...
+[User] API response in 4.98s: Before you proceed, could you please double-check the addresses for Hair Art Space and Youran Yoga Lifestyle Center? They seem to be in different cities, not Shanghai. I need both places to be in Shan...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Before you proceed, could you please double-check the addresses for Hair Art Space and Youran Yoga Lifestyle Center? They seem to be in different cities, not Shanghai. I need both places to be in Shan...
+[Rank 0][Agent] Starting generation, prompt_len=52551, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 16636
+[Rank 0][Agent] Generation done in 3.16s, output_tokens=51
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["Hair Art Space", "Youran Yoga Lifestyle Center", "Shanghai", "scalp massage", "protein correction", "private advanced yoga"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['Hair Art Space', 'Youran Yoga Lifestyle Center', 'Shanghai', 'scalp massage', 'protein correction', 'private advanced yoga']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Before you proceed, could you please double-check the addresses for Hair Art Space and Youran Yoga Lifestyle Center? They seem to be in different cities, not Shanghai. I need both places to be in Shan...
+[Rank 0][Agent] Starting generation, prompt_len=93867, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 30681
+[Rank 0][Agent] Generation done in 19.31s, output_tokens=592
+[Agent] Response: Based on your requirements, I have filtered the shops to ensure they are in Shanghai and within the specified distance from your office. Here are the relevant options for both the hair care package and the private advanced yoga class:
+
+### Hair Care Salons in Shanghai (within 1 km of your office):
+1
+[User] Received from agent: Based on your requirements, I have filtered the shops to ensure they are in Shanghai and within the specified distance from your office. Here are the relevant options for both the hair care package an...
+[User] Calling API (gpt-4.1)...
+[User] API response in 3.92s: Yes, please confirm the exact prices for the scalp massage and protein correction package at Yunzi Hair Care Salon and Tony & Guy (Huaihai Road Flagship Store), as well as the multi-class card for adv...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Yes, please confirm the exact prices for the scalp massage and protein correction package at Yunzi Hair Care Salon and Tony & Guy (Huaihai Road Flagship Store), as well as the multi-class card for adv...
+[Rank 0][Agent] Starting generation, prompt_len=97003, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 31383
+[Rank 0][Agent] Generation done in 7.26s, output_tokens=78
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["Yunzi Hair Care Salon", "Tony & Guy (Huaihai Road Flagship Store)", "Yuexin Yoga Studio", "Lotus Yoga (People's Square Branch)", "scalp massage", "protein correction", "private advanced yoga", "multi-class card"]}}
+</t
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['Yunzi Hair Care Salon', 'Tony & Guy (Huaihai Road Flagship Store)', 'Yuexin Yoga Studio', "Lotus Yoga (People's Square Branch)", 'scalp massage', 'protein correction', 'private advanced yoga', 'multi-class card']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Yes, please confirm the exact prices for the scalp massage and protein correction package at Yunzi Hair Care Salon and Tony & Guy (Huaihai Road Flagship Store), as well as the multi-class card for adv...
+[Rank 0][Agent] Starting generation, prompt_len=138454, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 45663
+[Rank 0][Agent] Generation done in 23.50s, output_tokens=450
+[Agent] Response: Based on the information provided, I have identified the following shops that meet your criteria. Here are the prices for the services you requested:
+
+### Hair Care Services:
+1. **Yunzi Hair Care Salon**:
+   - **Scalp Massage**: ¥120
+   - **Protein Correction**: ¥150
+   - **Total for Package**: ¥270
+[User] Received from agent: Based on the information provided, I have identified the following shops that meet your criteria. Here are the prices for the services you requested:
+
+### Hair Care Services:
+1. **Yunzi Hair Care Salo...
+[User] Calling API (gpt-4.1)...
+[User] API response in 4.49s: Thank you for the detailed breakdown. Before I decide, could you please confirm the following for me:
+
+1. For the yoga studios, does the price you listed for the private advanced class refer to a mult...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you for the detailed breakdown. Before I decide, could you please confirm the following for me:
+
+1. For the yoga studios, does the price you listed for the private advanced class refer to a mult...
+[Rank 0][Agent] Starting generation, prompt_len=140760, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 46267
+[Rank 0][Agent] Generation done in 11.63s, output_tokens=49
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["multi-class card", "private advanced yoga", "scalp massage", "protein correction", "no hidden fees", "schedule confirmation"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['multi-class card', 'private advanced yoga', 'scalp massage', 'protein correction', 'no hidden fees', 'schedule confirmation']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you for the detailed breakdown. Before I decide, could you please confirm the following for me:
+
+1. For the yoga studios, does the price you listed for the private advanced class refer to a mult...
+[Rank 0][Agent] Starting generation, prompt_len=182092, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 60496
+[Rank 0][Agent] Generation done in 29.48s, output_tokens=375
+[Agent] Response: Based on your detailed requirements, I have verified the following:
+
+### 1. **Yoga Studios and Multi-Class Cards**:
+- **Lotus Yoga (People's Square Branch)**:
+  - **Private Advanced Yoga Class**: The price listed earlier was for a single session. However, the shop does not offer a multi-class card.
+[User] Received from agent: Based on your detailed requirements, I have verified the following:
+
+### 1. **Yoga Studios and Multi-Class Cards**:
+- **Lotus Yoga (People's Square Branch)**:
+  - **Private Advanced Yoga Class**: The ...
+[User] Calling API (gpt-4.1)...
+[User] API response in 3.70s: That’s a problem—I specifically need a multi-class card for advanced private yoga, not just a single session. Can you check again if there are any yoga studios within 2km of the hair salons that offer...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: That’s a problem—I specifically need a multi-class card for advanced private yoga, not just a single session. Can you check again if there are any yoga studios within 2km of the hair salons that offer...
+[Rank 0][Agent] Starting generation, prompt_len=184174, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 60971
+[Rank 0][Agent] Generation done in 18.01s, output_tokens=48
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["multi-class card", "advanced private yoga", "yoga", "multi-class", "private class", "multi-class package"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['multi-class card', 'advanced private yoga', 'yoga', 'multi-class', 'private class', 'multi-class package']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: That’s a problem—I specifically need a multi-class card for advanced private yoga, not just a single session. Can you check again if there are any yoga studios within 2km of the hair salons that offer...
+[Rank 0][Agent] Starting generation, prompt_len=225649, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 75049
+[Rank 0][Agent] Generation done in 51.64s, output_tokens=674
+[Agent] Response: Based on your request for a **multi-class card** for an **advanced private yoga class**, I have identified the following options that offer multi-class packages in the area near the hair salons in Shanghai. These shops provide multi-class packages for advanced private yoga sessions, which may be sui
+[User] Received from agent: Based on your request for a **multi-class card** for an **advanced private yoga class**, I have identified the following options that offer multi-class packages in the area near the hair salons in Sha...
+[User] Calling API (gpt-4.1)...
+[User] API response in 3.07s: Thank you for checking. Just to confirm, the multi-class card at Yuexin Yoga Studio is for 10 advanced private sessions and costs ¥198, correct? And the hair care package at Yunzi Hair Care Salon is ¥...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you for checking. Just to confirm, the multi-class card at Yuexin Yoga Studio is for 10 advanced private sessions and costs ¥198, correct? And the hair care package at Yunzi Hair Care Salon is ¥...
+[Rank 0][Agent] Starting generation, prompt_len=229050, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 75871
+[Rank 0][Agent] Generation done in 25.66s, output_tokens=46
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["Yuexin Yoga Studio", "Yunzi Hair Care Salon", "cancellation policy", "rescheduling policy"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['Yuexin Yoga Studio', 'Yunzi Hair Care Salon', 'cancellation policy', 'rescheduling policy']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Thank you for checking. Just to confirm, the multi-class card at Yuexin Yoga Studio is for 10 advanced private sessions and costs ¥198, correct? And the hair care package at Yunzi Hair Care Salon is ¥...
+[Rank 0][Agent] Starting generation, prompt_len=258259, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 85878
+[Rank 0][Agent] Generation done in 44.73s, output_tokens=328
+[Agent] Response: Based on the information you provided, here are the details for the services you requested:
+
+### **Yunzi Hair Care Salon**
+- **Service**: Scalp massage and protein correction
+- **Price**: ¥270
+- **Cancellation Policy**: Free cancellation up to 24 hours before the appointment
+- **Rescheduling Policy*
+[User] Received from agent: Based on the information you provided, here are the details for the services you requested:
+
+### **Yunzi Hair Care Salon**
+- **Service**: Scalp massage and protein correction
+- **Price**: ¥270
+- **Can...
+[User] Calling API (gpt-4.1)...
+[User] API response in 5.66s: Yes, please proceed with booking both the hair care package at Yunzi Hair Care Salon for 10 AM the day after tomorrow, and the multi-class card for advanced private yoga at Yuexin Yoga Studio, to be a...
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Yes, please proceed with booking both the hair care package at Yunzi Hair Care Salon for 10 AM the day after tomorrow, and the multi-class card for advanced private yoga at Yuexin Yoga Studio, to be a...
+[Rank 0][Agent] Starting generation, prompt_len=260003, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 86297
+[Rank 0][Agent] Generation done in 32.00s, output_tokens=45
+[Agent] Response: <tool_call>
+{"name": "instore_shop_search_recommend", "arguments": {"keywords": ["Yunzi Hair Care Salon", "Yuexin Yoga Studio", "book", "activate multi-class card"]}}
+</tool_call>
+[Agent] Tool call: instore_shop_search_recommend({'keywords': ['Yunzi Hair Care Salon', 'Yuexin Yoga Studio', 'book', 'activate multi-class card']})
+[Rank 0][Agent] generate_local called, model=policy_model
+[Agent] Last user message: Yes, please proceed with booking both the hair care package at Yunzi Hair Care Salon for 10 AM the day after tomorrow, and the multi-class card for advanced private yoga at Yuexin Yoga Studio, to be a...
+[Rank 0][Agent] Starting generation, prompt_len=295005, max_new_tokens=1024
+[Rank 0][Agent] Input tokens: 98308

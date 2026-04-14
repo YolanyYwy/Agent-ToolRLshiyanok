@@ -1,0 +1,33 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+[load_checkpoint] path=logs/qwen3_4b_seq/checkpoints/after_retail
+[load_checkpoint] safetensor_files=[]
+[load_checkpoint] bin_files=[]
+Traceback (most recent call last):
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 257, in <module>
+    main()
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 230, in main
+    trainer.load_checkpoint(args.resume_from)
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 1697, in load_checkpoint
+    self.policy.load_checkpoint(str(ckpt_path), load_optimizer=False)
+  File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 800, in load_checkpoint
+    raise FileNotFoundError(
+FileNotFoundError: No safetensors or bin files found in logs/qwen3_4b_seq/checkpoints/after_retail. Please check the checkpoint directory structure.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 257, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py", line 230, in main
+[rank0]:     trainer.load_checkpoint(args.resume_from)
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/grpo_trainer.py", line 1697, in load_checkpoint
+[rank0]:     self.policy.load_checkpoint(str(ckpt_path), load_optimizer=False)
+[rank0]:   File "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/continual_learning/policy_model.py", line 800, in load_checkpoint
+[rank0]:     raise FileNotFoundError(
+[rank0]: FileNotFoundError: No safetensors or bin files found in logs/qwen3_4b_seq/checkpoints/after_retail. Please check the checkpoint directory structure.

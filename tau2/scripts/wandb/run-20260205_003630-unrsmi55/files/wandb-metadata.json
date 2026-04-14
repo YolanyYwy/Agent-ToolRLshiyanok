@@ -1,0 +1,145 @@
+{
+  "os":  "Linux-5.15.0-136-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.13",
+  "startedAt":  "2026-02-04T16:36:30.179851Z",
+  "args":  [
+    "--phase",
+    "2",
+    "--model_name_or_path",
+    "/home/houzhiyan/Qwen3-4B",
+    "--model_dtype",
+    "bfloat16",
+    "--batch_size_per_gpu",
+    "1",
+    "--gradient_accumulation_steps",
+    "1",
+    "--num_steps_per_task",
+    "100",
+    "--learning_rate",
+    "1e-6",
+    "--kl_coef",
+    "0.1",
+    "--cl_algorithm",
+    "replay",
+    "--task_order",
+    "airline",
+    "retail",
+    "instore",
+    "ota",
+    "delivery",
+    "telecom",
+    "--log_dir",
+    "logs/replay",
+    "--wandb_project",
+    "qwen3-4b-cl",
+    "--trajectory_log_interval",
+    "1",
+    "--num_samples_per_prompt",
+    "2",
+    "--use_flash_attention",
+    "--gradient_checkpointing",
+    "--max_new_tokens",
+    "1024",
+    "--seed",
+    "42",
+    "--pass_at_k",
+    "4",
+    "--num_eval_samples",
+    "5",
+    "--num_eval_tasks",
+    "20",
+    "--checkpoint_interval",
+    "20",
+    "--user_api_base",
+    "https://api.lingleap.com/v1",
+    "--user_api_key",
+    "sk-st5yh98uy1h854ngLMmiDkruIe8pPJPuLtZzCjM2a0qufOO4",
+    "--user_model",
+    "gpt-4.1",
+    "--skip_intermediate_eval"
+  ],
+  "program":  "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/train_grpo_cl.py",
+  "codePath":  "AGentCL/src/tau2/scripts/train_grpo_cl.py",
+  "codePathLocal":  "train_grpo_cl.py",
+  "git":  {
+    "remote":  "git@github.com:yueluoshuangtian/agent.git",
+    "commit":  "0f689a2e0fd62fdc0765f07a6511f8ae7860da58"
+  },
+  "email":  "houzhiyan2023@ia.ac.cn",
+  "root":  "/home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts",
+  "host":  "gpu-node7",
+  "executable":  "/home/houzhiyan/anaconda3/envs/agent/bin/python3.11",
+  "cpu_count":  112,
+  "cpu_count_logical":  224,
+  "gpu":  "NVIDIA H20",
+  "gpu_count":  8,
+  "disk":  {
+    "/":  {
+      "total":  "943934369792",
+      "used":  "27191185408"
+    }
+  },
+  "memory":  {
+    "total":  "270002810880"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-ad1aba3e-55d9-12ee-16d6-8156e06a199e"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-884a120b-cd18-1178-c47c-73a5d7cacf6b"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-3a094598-54c4-4732-9e1b-71617b9a64c4"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-c11a9438-51ff-03eb-6e2c-350a90a39caa"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-a040cffd-3948-f3f3-998c-4f75b54fbb40"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-e720ede6-84f8-2050-2cea-dde1ac0845ff"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-5418227b-69ec-ceaa-f68c-a2f39074fbbd"
+    },
+    {
+      "name":  "NVIDIA H20",
+      "memoryTotal":  "102625181696",
+      "cudaCores":  9984,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-bbf70c85-4012-3db7-47e3-abb932a08fd7"
+    }
+  ],
+  "cudaVersion":  "12.4",
+  "writerId":  "jimj151fbjgzbkgjdb54kcj7ldxbbbku"
+}

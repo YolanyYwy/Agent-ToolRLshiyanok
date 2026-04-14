@@ -1,0 +1,77 @@
+
+============================================================
+[Resume] Loading checkpoint from /home/houzhiyan/agent-ywy/agent/AGentCL/src/tau2/scripts/logs/sequential/checkpoints/after_retail
+============================================================
+/home/houzhiyan/anaconda3/envs/agent/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[Resume] Checkpoint loaded successfully
+============================================================
+
+[Accelerate] world_size=8 local_rank=0
+[load_checkpoint] path=logs/sequential/checkpoints/after_retail
+[load_checkpoint] safetensor_files=['logs/sequential/checkpoints/after_retail/model-00001-of-00003.safetensors', 'logs/sequential/checkpoints/after_retail/model-00002-of-00003.safetensors', 'logs/sequential/checkpoints/after_retail/model-00003-of-00003.safetensors']
+[load_checkpoint] bin_files=[]
+[load_checkpoint] Loading 3 safetensor files...
+The tokenizer you are loading from 'logs/sequential/checkpoints/after_retail' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[load_checkpoint] Checkpoint loaded successfully from logs/sequential/checkpoints/after_retail
+[Phase 2] Loaded zero-shot results from logs/sequential/phase1_zero_shot.json
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'delivery', 'ota']
+
+[Resume] Starting from task 1 (retail)
+[Resume] Skipping training for task 1, starting from evaluation
+[Resume] Will resume evaluation from domain: airline
+
+[Skip] Task 0 (airline) - already completed
+
+============================================================
+[Phase 2] Task 1: Training on retail
+============================================================
+Task 1 (retail):   0%|                                                           | 0/100 [00:00<?, ]
+[Skip] Skipping training for task 1 (retail) - resuming from evaluation
+
+[Evaluation after Task 1] Testing all trained domains (0~1)...
+[Resume] Resuming evaluation from domain airline (index 0)
+
+[Eval] Testing airline...
+
+[Eval] Starting distributed pass@k evaluation on airline
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 141
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 24.6s, 16 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(63.0s) -> success=1/1, @1=1.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for airline:
+  pass@1: 1.000 ± 0.000
+
+[Eval] Testing retail...
+
+[Eval] Starting distributed pass@k evaluation on retail
+  Tasks: 1, Samples needed: 1, Ranks available: 8
+[Eval] Task 1/1: 119
+  → Each rank generating 1 trajectories...
+
+============================================================
+  [Sample 1/1] Starting...
+============================================================
+  [Rank 0] Sample 1/1 done in 16.7s, 12 messages
+  [Rank 0] All 1 samples done, got 1 trajectories
+(25.5s) -> success=1/1, @1=1.00
+[Rank 0] Eval loop done, entering final sync...
+[Rank 0] Final sync done.
+
+[Eval] Results for retail:
+  pass@1: 1.000 ± 0.000
+[Rank 0] Finished all evaluations, waiting for sync...
+[Sync] All ranks synchronized after evaluation.

@@ -1,0 +1,331 @@
+[Accelerate] world_size=8 local_rank=0
+
+============================================================
+[Phase 2] Continual Learning Training
+============================================================
+Training domains: ['airline', 'retail', 'instore', 'ota', 'delivery']
+
+============================================================
+[Phase 2] Task 0: Training on airline
+============================================================
+Task 0 (airline):   0%|                                                          | 0/100 [00:00<?, ]
+
+[Step 0] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 1] Task 1/1: 250
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 2] Task 1/1: 74
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 3] Task 1/1: 43
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 4] Task 1/1: 145
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+  warnings.warn(  # warn only once
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_4...
+Saved trajectory buffer to logs/sequential/checkpoint_task_0_step_4/trajectories.json (0 trajectories)
+Saved metrics to logs/sequential/metrics.json
+[Checkpoint] Step 4 checkpoint saved.
+
+[Step 5] Task 1/1: 118
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 6] Task 1/1: 9
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 7] Task 1/1: 193
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 8] Task 1/1: 242
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 9] Task 1/1: 250
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_9...
+Saved trajectory buffer to logs/sequential/checkpoint_task_0_step_9/trajectories.json (0 trajectories)
+Saved metrics to logs/sequential/metrics.json
+[Checkpoint] Step 9 checkpoint saved.
+
+[Step 10] Task 1/1: 240
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 11] Task 1/1: 17
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 12] Task 1/1: 204
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 13] Task 1/1: 56
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 14] Task 1/1: 207
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_14...
+Saved trajectory buffer to logs/sequential/checkpoint_task_0_step_14/trajectories.json (0 trajectories)
+Saved metrics to logs/sequential/metrics.json
+[Checkpoint] Step 14 checkpoint saved.
+[Checkpoint] Removed old checkpoint: checkpoint_task_0_step_4
+
+[Step 15] Task 1/1: 54
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 16] Task 1/1: 200
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 17] Task 1/1: 282
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 18] Task 1/1: 47
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 19] Task 1/1: 30
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_19...
+Saved trajectory buffer to logs/sequential/checkpoint_task_0_step_19/trajectories.json (0 trajectories)
+Saved metrics to logs/sequential/metrics.json
+[Checkpoint] Step 19 checkpoint saved.
+[Checkpoint] Removed old checkpoint: checkpoint_task_0_step_9
+
+[Step 20] Task 1/1: 272
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 21] Task 1/1: 97
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 22] Task 1/1: 144
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 23] Task 1/1: 49
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+
+[Step 24] Task 1/1: 166
+
+  → Each rank generating 2 trajectories...
+
+============================================================
+  [Sample 1/2] Starting...
+============================================================
+  ✗ Failed to generate trajectories: cannot import name 'GPT41UserSimulator' from 'AGentCL.user.user_simulator' (/home/houzhiyan/agent-ywy/agent/AGentCL/src/AGentCL/user/user_simulator.py)
+  Global stats: total=0, pos=0, neg=0
+  ⏭ Skipping task update: no samples
+    All rewards across ranks: []
+[Checkpoint] Saving step checkpoint to logs/sequential/checkpoint_task_0_step_24...
